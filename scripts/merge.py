@@ -17,12 +17,12 @@ US = {"foreign": "Secretary of State", "finance": "Secretary of the Treasury", "
       "interior": "Secretary of Homeland Security", "bank": "Chairman, Federal Reserve"}
 TOPIC = {
     "foreign": [r"foreign(?! (trade|invest|commerc|econom|exchange))|external (affairs|relations)", r"international relations|international affairs|international cooperation"],
-    "finance": [r"\bfinances?\b|treasury|exchequer|\bhacienda\b", r"\beconom(y|ic affairs)\b"],
+    "finance": [r"(?<![-\w])finances?\b|treasury|treasurer|exchequer|\bhacienda\b", r"\beconom(y|ic affairs)\b"],
     "defence": [r"defen[sc]e|armed forces|military affairs"],
     "interior": [r"\binterior\b|home affairs|home department|internal affairs|homeland security", r"public security|internal security"],
 }
 LEAD = r"^((acting|caretaker|interim|transitional|transition|co-?)[ -]*)*"
-JUNIOR = re.compile(LEAD + r"(deputy minister|vice minister|minister of state(?! and| &)|state minister|minister.delegate|assistant|"
+JUNIOR = re.compile(LEAD + r"(deputy minister|vice minister|minister of state(?! and| &| in charge|,)|state minister|chief secretary|parliamentary|minister.delegate|assistant|"
                     r"parliamentary|under.?secretary|junior|resident minister|second minister|minister in the ministry|"
                     r"ambassador|chief of staff|director|adviser|advisor|special )", re.I)
 
@@ -31,6 +31,10 @@ def leader(position):
     """The leader roles a CIA post covers. 'King & Prime Minister' covers two."""
     p = re.sub(LEAD, "", position.lower())
     out = set()
+    if re.match(r"minister of state (&|and) president of the govern", p):  # Monaco
+        return {"pm"}
+    if re.match(r"(chair\w*|president),? (of the )?(transitional )?(presidential |presidency |sovereignty |leadership )+council", p):
+        return {"state"}
     if re.match(r"governor[- ]general", p):
         return {"gg"}
     if re.match(r"(president|presidency|premier)[’']?s\b|prime minister[’']s", p):
@@ -47,8 +51,8 @@ def leader(position):
     return out
 
 
-def pick(rows, role):
-    """The CIA row that holds this post, or None."""
+def pick(rows, role, claims=()):
+    """The CIA row that holds this post, or None. A row whose person another source confirms comes first."""
     if role == "bank":
         c = [r for r in rows if r["category"] == "bank" and not re.search(r"deputy|vice|trade bank|development", r["position"], re.I)]
         return c[0] if c else None
@@ -58,12 +62,13 @@ def pick(rows, role):
             if r["section"] and "national" not in r["section"].lower() or r["category"] in ("bank", "diplomat"):
                 continue
             m = re.search(pattern, r["position"], re.I)
-            if m and not JUNIOR.match(r["position"]) and re.search(r"minister|secretary|chancellor|treasurer", r["position"], re.I) \
-                    and not re.search(r"(minister of state|minister) in the|attached to", r["position"], re.I):
+            if m and not JUNIOR.match(r["position"]) and re.search(r"\bmin(ister)?\b|secretary|chancellor|treasurer", r["position"], re.I) \
+                    and not re.search(r"(minister of state|minister) in the|financial services|attached to", r["position"], re.I):
                 after = len(re.split(r"\b(?:minister|secretary of state|secretary)\b(?: of| for)?", r["position"][:m.start()], flags=re.I)[-1])
-                c.append((after, len(r["position"]), id(r), r))
+                sure = not any(r["name"] and same_person(r["name"], x["name"]) for x in claims)
+                c.append((sure, bool(re.match(LEAD + "secretary of state for", r["position"], re.I)), after, len(r["position"]), id(r), r))
         if c:
-            return min(c)[3]
+            return min(c)[-1]
     return None
 
 
@@ -86,6 +91,10 @@ def decide(cia_name, cia_date, claims):
         recent = (date.fromisoformat(official["as_of"]) - timedelta(days=60)).isoformat()
         if new["since"] < recent:
             new = None
+    if official and not new and any(c["since"] and c["since"] <= cia_date and same_person(c["name"], official["name"]) for c in claims):
+        # This person was already in office when the CIA page was written, and the CIA names someone else:
+        # the list is lagging, so being printed later proves nothing.
+        return ("same", official) if cia_name and same_person(cia_name, official["name"]) else ("conflict", official) if cia_name else ("none", None)
     best = new or official or (live[0] if live else None)
     if best:
         if cia_name and same_person(cia_name, best["name"]):
@@ -98,7 +107,7 @@ def decide(cia_name, cia_date, claims):
         # Someone who took office before the CIA's date and is not on the CIA page has most likely left since.
         undated = [c for c in claims if not c["since"]]
         return ("conflict", undated[0]) if undated else ("none", None)
-    return ("newer", claims[0]) if claims and claims[0]["as_of"] and claims[0]["as_of"] > cia_date else ("none", None)
+    return "none", None
 
 
 def stamp(row, check, claim=None, cia_name=""):
@@ -176,7 +185,7 @@ def merge_country(slug, country, cia_date, rows, claims):
     for role in ("foreign", "finance", "defence", "interior", "bank"):
         if not by.get(role):
             continue
-        r = pick(rows, role)
+        r = pick(rows, role, by[role])
         if not r:
             continue
         lead = bool(leader(r["position"]))
@@ -200,8 +209,8 @@ def merge_country(slug, country, cia_date, rows, claims):
         if not role.startswith("min:"):
             continue
         want, c = set(role[4:].split()), cs[0]
-        if c["since"] <= cia_date:
-            continue
+        if c["since"] <= cia_date or (changed and changed["since"] and c["since"] < changed["since"]):
+            continue  # also skipped: ministers of a government that has itself been replaced since
         fit = []
         for r in rows:
             if r["category"] != "minister" or r["section"] or JUNIOR.match(r["position"]) or not re.search(r"minister|secretary", r["position"], re.I):

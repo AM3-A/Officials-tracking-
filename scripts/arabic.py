@@ -127,6 +127,7 @@ abdulaziz abdelaziz|عبد العزيز
 abdulrahman abderrahmane abdirahman|عبد الرحمن
 hadi|هادي
 fattah fatah|فتاح
+allah|الله
 madjid majeed|مجيد
 kerim krim|كريم
 hak haq|حق
@@ -278,7 +279,7 @@ def _word(w, iso):
 def spell(name, iso):
     text = unicodedata.normalize("NFKD", name)
     text = "".join(c for c in text if not unicodedata.combining(c)).lower()
-    text = re.sub(r"['’`.]", "", text)
+    text = re.sub(r"['’‘`.ʻʼʿʾ]", "", text)
     out = []
     for word in text.split():
         if word == "al":
@@ -374,8 +375,8 @@ class Wikidata:
             found = {e.get("sitelinks", {}).get("enwiki", {}).get("title"): e.get("labels", {}).get("ar", {}).get("value")
                      for e in data.get("entities", {}).values()}
             for t in part:
-                have[t] = {"ar": found.get(t), "checked": today.isoformat()}
-        return {t: have[t]["ar"] for t in titles if t in have and have[t]["ar"]}
+                have[t] = {"ar": re.sub(r"\s*\(.*?\)", "", found.get(t) or "") or None, "checked": today.isoformat()}
+        return {t: re.sub(r"\s*\(.*?\)", "", have[t]["ar"]) for t in titles if t in have and have[t]["ar"]}
 
     def lookup(self, name, iso, today=None):
         """Returns a cache entry {qid, ar, checked}; None when out of time or offline."""

@@ -78,9 +78,14 @@ SKIP = {"al", "el", "bin", "bint", "ibn", "abd", "dr", "mr", "mrs", "ms", "sir",
         "van", "der", "jr", "ii", "iii", "iv", "ul", "aka"}
 
 
+NICK = {k: v for v, ks in {"alexander": "alyaksandr aliaksandr aleksandr oleksandr aleksander alexandr", "isaac": "yitzhak itzhak yitzchak",
+                           "benjamin": "binyamin", "ferdinand": "bongbong", "michael": "mikhail mykhailo mikalay", "nicholas": "nikolai nikolay mykola"}.items()
+        for k in ks.split()}
+
+
 def _bones(t):
     t = t.replace("ph", "f").replace("kh", "k").replace("gh", "g").replace("ou", "u").replace("q", "k").replace("c", "k")
-    t = re.sub(r"[aeiouwyh]", "", t.replace("dh", "d").replace("j", "g").replace("z", "s"))
+    t = re.sub(r"[aeiouwyh]", "", t.replace("dh", "d").replace("j", "k").replace("g", "k").replace("z", "s"))
     return re.sub(r"(.)\1+", r"\1", t)
 
 
@@ -93,7 +98,7 @@ def same_person(a, b):
     from difflib import SequenceMatcher
     ratio = lambda x, y: SequenceMatcher(None, x, y).ratio()
     pa, pb = plain(re.sub(r"\([^)]*\)", " ", a)), plain(re.sub(r"\([^)]*\)", " ", b))
-    pa, pb = _abd(pa), _abd(pb)
+    pa, pb = (" ".join(NICK.get(w, w) for w in _abd(p).split()) for p in (pa, pb))
     if not pa or not pb:
         return False
     x = [t for t in pa.split() if t not in SKIP and len(t) > 1] or pa.split()
@@ -103,6 +108,8 @@ def same_person(a, b):
 
     def link(i, j):
         r = ratio(i, j)
+        if min(len(i), len(j)) >= 6 and (i.startswith(j) or j.startswith(i)):
+            return 0.9
         bi, bj = _bones(i), _bones(j)
         if len(bi) >= 2 and bi == bj and r >= 0.4:
             return 1.0
@@ -218,8 +225,10 @@ def leader_role(title):
         return None
     if re.search(r"governor[- ]general", t):
         return "gg"
+    if re.search(r"(sovereignty|presidential|presidency|leadership) council", t):
+        return "state"
     if re.search(r"prime minister|premier|chancellor|head of government|taoiseach|council of ministers|president of the government|"
-                 r"minister of state|cabinet secretary|minister-president|chief minister|governorate", t):
+                 r"minister of state|cabinet secretary|minister-president|chief minister", t):
         return "pm"
     if re.search(r"president|king|queen|sultan|em[ie]r|amir|prince|grand duke|emperor|pope|supreme leader|head of state|"
                  r"captain regent|captains regent|monarch|sovereign|o le ao|yang di", t):
@@ -272,15 +281,25 @@ def parse_dates(html, places):
             continue
         a, l, s = next(i for i, h in enumerate(head) if h.startswith("assumed")), head.index("leader"), head.index("state")
         o = head.index("office") if "office" in head else None
+        # From 2022 on, the year stands only in the heading above the table.
+        above = table.find_previous(["h2", "h3", "h4"])
+        year = re.fullmatch(r"\s*(20\d{2})\s*(\[.*)?", text(above)) if above else None
         for r in rows[1:]:
             if len(r) <= max(a, l, s) or not all(r[i][0] for i in (a, l, s)):
                 continue
-            d, slug = when(text(r[a][0])), places.find(text(r[s][0]))
+            day, slug = re.sub(r"\[[^\]]*\]", "", text(r[a][0])), places.find(text(r[s][0]))
+            if year and not re.search(r"\b(19|20)\d{2}\b", day):
+                day += " " + year.group(1)
+            d = when(day)
             name, title, _ = person(r[l][0])
-            office = text(r[o][0]) if o is not None and len(r) > o else ""
+            cell = r[o][0] if o is not None and len(r) > o else None
+            # 'Prime Minister: 2003 - 2014 / President: 28 August 2014 - present': each office has its own date.
+            held = [(when(t.partition(":")[2]), t.partition(":")[0]) for t in (text(li) for li in (cell.find_all("li") if cell else []))
+                    if ":" in t and "present" in t]
+            held = [h for h in held if h[0]] or [(d, text(cell))]
             if d and slug:
                 for k in {title, plain(name)} - {None}:
-                    out.setdefault((slug, k), []).append((d, office))
+                    out.setdefault((slug, k), []).extend(held)
     return out
 
 
@@ -368,7 +387,9 @@ def parse_bank(pages, places):
             block = None
             blocks = []
             for y, t, b in lines[k]:
-                if b:
+                if b and block and not block[2] and y - block[0] < 40:
+                    block[1] += " " + t  # a long name on two lines
+                elif b:
                     block = [y, t, []]
                     blocks.append(block)
                 elif block:
@@ -388,7 +409,7 @@ def parse_bank(pages, places):
                 if not slug or not name:
                     continue
                 role = None
-                if not re.search(r"deput\w*\b(?! (prime|premier))|vice[- ](?!(prime|premier|president|chancellor))|delegate|under|permanent|director|advis|assistant|second", title, re.I):
+                if not re.search(r"deput\w*\b(?! (prime|premier))|vice[- ](?!(prime|premier|president|chancellor))|delegate|under|permanent|director|advis|assistant|second|viceminist|\bII\b", title, re.I):
                     if re.search(r"minister|secretary of (the )?(treasury|finance)|treasurer|chancellor", title, re.I) and \
                             re.search(r"\bfinances?\b|treasur|exchequer", title, re.I):
                         role = "finance"
@@ -434,7 +455,8 @@ def wikidata_ministers(get, country_q, iso_slug):
             slug, post, start = q2slug.get(v("c").rsplit("/", 1)[1]), v("post"), v("start")[:10]
             subj = " ".join(subject(post))
             if not slug or not subj or start > date.today().isoformat() or re.search(
-                    r"deputy|prime|shadow|junior|vice|parliamentary|assistant|former|minister of state|first minister|list of", post, re.I):
+                    r"deputy|prime|shadow|junior|vice|parliamentary|assistant|former|minister of state|first minister|list of|under-?secretary|state secretary|"
+                    r"secretary of state of", post, re.I) or (re.search(r"secretary of state", post, re.I) and slug != "united-kingdom"):
                 continue
             key = (slug, subj)
             if key not in best or start > best[key]["since"]:
