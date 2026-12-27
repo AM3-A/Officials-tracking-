@@ -1,0 +1,200 @@
+country,slug,iso,arabic
+Afghanistan,afghanistan,AF,أفغانستان
+Albania,albania,AL,ألبانيا
+Algeria,algeria,DZ,الجزائر
+Andorra,andorra,AD,أندورا
+Angola,angola,AO,أنغولا
+Antigua and Barbuda,antigua-and-barbuda,AG,أنتيغوا وبربودا
+Argentina,argentina,AR,الأرجنتين
+Armenia,armenia,AM,أرمينيا
+Aruba,aruba,AW,أروبا
+Australia,australia,AU,أستراليا
+Austria,austria,AT,النمسا
+Azerbaijan,azerbaijan,AZ,أذربيجان
+"Bahamas, The",bahamas-the,BS,جزر البهاما
+Bahrain,bahrain,BH,البحرين
+Bangladesh,bangladesh,BD,بنغلاديش
+Barbados,barbados,BB,بربادوس
+Belarus,belarus,BY,بيلاروس
+Belgium,belgium,BE,بلجيكا
+Belize,belize,BZ,بليز
+Benin,benin,BJ,بنين
+Bermuda,bermuda,BM,برمودا
+Bhutan,bhutan,BT,بوتان
+Bolivia,bolivia,BO,بوليفيا
+Bosnia and Herzegovina,bosnia-and-herzegovina,BA,البوسنة والهرسك
+Botswana,botswana,BW,بوتسوانا
+Brazil,brazil,BR,البرازيل
+Brunei,brunei,BN,بروناي
+Bulgaria,bulgaria,BG,بلغاريا
+Burkina Faso,burkina-faso,BF,بوركينا فاسو
+Burma,burma,MM,ميانمار
+Burundi,burundi,BI,بوروندي
+Cabo Verde,cabo-verde,CV,الرأس الأخضر
+Cambodia,cambodia,KH,كمبوديا
+Cameroon,cameroon,CM,الكاميرون
+Canada,canada,CA,كندا
+Central African Republic,central-african-republic,CF,جمهورية أفريقيا الوسطى
+Chad,chad,TD,تشاد
+Chile,chile,CL,تشيلي
+China,china,CN,الصين
+Colombia,colombia,CO,كولومبيا
+Comoros,comoros,KM,جزر القمر
+"Congo, Democratic Republic of the",congo-democratic-republic-of-the,CD,جمهورية الكونغو الديمقراطية
+"Congo, Republic of the",congo-republic-of-the,CG,جمهورية الكونغو
+Cook Islands,cook-islands,CK,جزر كوك
+Costa Rica,costa-rica,CR,كوستاريكا
+Cote d'Ivoire,cote-divoire,CI,ساحل العاج
+Croatia,croatia,HR,كرواتيا
+Cuba,cuba,CU,كوبا
+Cyprus,cyprus,CY,قبرص
+Czechia,czechia,CZ,التشيك
+Denmark,denmark,DK,الدنمارك
+Djibouti,djibouti,DJ,جيبوتي
+Dominica,dominica,DM,دومينيكا
+Dominican Republic,dominican-republic,DO,جمهورية الدومينيكان
+Ecuador,ecuador,EC,الإكوادور
+Egypt,egypt,EG,مصر
+El Salvador,el-salvador,SV,السلفادور
+Equatorial Guinea,equatorial-guinea,GQ,غينيا الاستوائية
+Eritrea,eritrea,ER,إريتريا
+Estonia,estonia,EE,إستونيا
+Eswatini,eswatini,SZ,إسواتيني
+Ethiopia,ethiopia,ET,إثيوبيا
+Fiji,fiji,FJ,فيجي
+Finland,finland,FI,فنلندا
+France,france,FR,فرنسا
+Gabon,gabon,GA,الغابون
+"Gambia, The",gambia-the,GM,غامبيا
+Georgia,georgia,GE,جورجيا
+Germany,germany,DE,ألمانيا
+Ghana,ghana,GH,غانا
+Greece,greece,GR,اليونان
+Grenada,grenada,GD,غرينادا
+Guatemala,guatemala,GT,غواتيمالا
+Guinea,guinea,GN,غينيا
+Guinea-Bissau,guinea-bissau,GW,غينيا بيساو
+Guyana,guyana,GY,غيانا
+Haiti,haiti,HT,هايتي
+Holy See (Vatican City),holy-see-vatican-city,VA,الفاتيكان
+Honduras,honduras,HN,هندوراس
+Hungary,hungary,HU,المجر
+Iceland,iceland,IS,آيسلندا
+India,india,IN,الهند
+Indonesia,indonesia,ID,إندونيسيا
+Iran,iran,IR,إيران
+Iraq,iraq,IQ,العراق
+Ireland,ireland,IE,أيرلندا
+Israel,israel,IL,إسرائيل
+Italy,italy,IT,إيطاليا
+Jamaica,jamaica,JM,جامايكا
+Japan,japan,JP,اليابان
+Jordan,jordan,JO,الأردن
+Kazakhstan,kazakhstan,KZ,كازاخستان
+Kenya,kenya,KE,كينيا
+Kiribati,kiribati,KI,كيريباتي
+"Korea, North",korea-north,KP,كوريا الشمالية
+"Korea, South",korea-south,KR,كوريا الجنوبية
+Kosovo,kosovo,XK,كوسوفو
+Kuwait,kuwait,KW,الكويت
+Kyrgyzstan,kyrgyzstan,KG,قيرغيزستان
+Laos,laos,LA,لاوس
+Latvia,latvia,LV,لاتفيا
+Lebanon,lebanon,LB,لبنان
+Lesotho,lesotho,LS,ليسوتو
+Liberia,liberia,LR,ليبيريا
+Libya,libya,LY,ليبيا
+Liechtenstein,liechtenstein,LI,ليختنشتاين
+Lithuania,lithuania,LT,ليتوانيا
+Luxembourg,luxembourg,LU,لوكسمبورغ
+Madagascar,madagascar,MG,مدغشقر
+Malawi,malawi,MW,ملاوي
+Malaysia,malaysia,MY,ماليزيا
+Maldives,maldives,MV,جزر المالديف
+Mali,mali,ML,مالي
+Malta,malta,MT,مالطا
+Marshall Islands,marshall-islands,MH,جزر مارشال
+Mauritania,mauritania,MR,موريتانيا
+Mauritius,mauritius,MU,موريشيوس
+Mexico,mexico,MX,المكسيك
+"Micronesia, Federated States of",micronesia-federated-states-of,FM,ميكرونيزيا
+Moldova,moldova,MD,مولدوفا
+Monaco,monaco,MC,موناكو
+Mongolia,mongolia,MN,منغوليا
+Montenegro,montenegro,ME,الجبل الأسود
+Morocco,morocco,MA,المغرب
+Mozambique,mozambique,MZ,موزمبيق
+Namibia,namibia,NA,ناميبيا
+Nauru,nauru,NR,ناورو
+Nepal,nepal,NP,نيبال
+Netherlands,netherlands,NL,هولندا
+New Zealand,new-zealand,NZ,نيوزيلندا
+Nicaragua,nicaragua,NI,نيكاراغوا
+Niger,niger,NE,النيجر
+Nigeria,nigeria,NG,نيجيريا
+Niue,niue,NU,نيوي
+North Macedonia,north-macedonia,MK,مقدونيا الشمالية
+Norway,norway,NO,النرويج
+Oman,oman,OM,عُمان
+Pakistan,pakistan,PK,باكستان
+Palau,palau,PW,بالاو
+Panama,panama,PA,بنما
+Papua New Guinea,papua-new-guinea,PG,بابوا غينيا الجديدة
+Paraguay,paraguay,PY,باراغواي
+Peru,peru,PE,بيرو
+Philippines,philippines,PH,الفلبين
+Poland,poland,PL,بولندا
+Portugal,portugal,PT,البرتغال
+Qatar,qatar,QA,قطر
+Romania,romania,RO,رومانيا
+Russia,russia,RU,روسيا
+Rwanda,rwanda,RW,رواندا
+Saint Kitts and Nevis,saint-kitts-and-nevis,KN,سانت كيتس ونيفيس
+Saint Lucia,saint-lucia,LC,سانت لوسيا
+Saint Vincent and the Grenadines,saint-vincent-and-the-grenadines,VC,سانت فنسنت وجزر غرينادين
+Samoa,samoa,WS,ساموا
+San Marino,san-marino,SM,سان مارينو
+Sao Tome and Principe,sao-tome-and-principe,ST,ساو تومي وبرينسيبي
+Saudi Arabia,saudi-arabia,SA,المملكة العربية السعودية
+Senegal,senegal,SN,السنغال
+Serbia,serbia,RS,صربيا
+Seychelles,seychelles,SC,سيشل
+Sierra Leone,sierra-leone,SL,سيراليون
+Singapore,singapore,SG,سنغافورة
+Slovakia,slovakia,SK,سلوفاكيا
+Slovenia,slovenia,SI,سلوفينيا
+Solomon Islands,solomon-islands,SB,جزر سليمان
+Somalia,somalia,SO,الصومال
+South Africa,south-africa,ZA,جنوب أفريقيا
+South Sudan,south-sudan,SS,جنوب السودان
+Spain,spain,ES,إسبانيا
+Sri Lanka,sri-lanka,LK,سريلانكا
+Sudan,sudan,SD,السودان
+Suriname,suriname,SR,سورينام
+Sweden,sweden,SE,السويد
+Switzerland,switzerland,CH,سويسرا
+Syria,syria,SY,سوريا
+Taiwan,taiwan,TW,تايوان
+Tajikistan,tajikistan,TJ,طاجيكستان
+Tanzania,tanzania,TZ,تنزانيا
+Thailand,thailand,TH,تايلاند
+Timor-Leste,timor-leste,TL,تيمور الشرقية
+Togo,togo,TG,توغو
+Tonga,tonga,TO,تونغا
+Trinidad and Tobago,trinidad-and-tobago,TT,ترينيداد وتوباغو
+Tunisia,tunisia,TN,تونس
+Turkey,turkey,TR,تركيا
+Turkmenistan,turkmenistan,TM,تركمانستان
+Tuvalu,tuvalu,TV,توفالو
+Uganda,uganda,UG,أوغندا
+Ukraine,ukraine,UA,أوكرانيا
+United Arab Emirates,united-arab-emirates,AE,الإمارات العربية المتحدة
+United Kingdom,united-kingdom,GB,المملكة المتحدة
+Uruguay,uruguay,UY,أورغواي
+Uzbekistan,uzbekistan,UZ,أوزبكستان
+Vanuatu,vanuatu,VU,فانواتو
+Venezuela,venezuela,VE,فنزويلا
+Vietnam,vietnam,VN,فيتنام
+Yemen,yemen,YE,اليمن
+Zambia,zambia,ZM,زامبيا
+Zimbabwe,zimbabwe,ZW,زيمبابوي
