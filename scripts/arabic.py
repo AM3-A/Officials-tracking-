@@ -85,7 +85,7 @@ khadija khadijah|خديجة
 layla leila laila|ليلى
 hala|هالة
 rania|رانيا
-nur nour|نور
+nur|نور
 jamal gamal|جمال
 jamil|جميل
 karim kareem|كريم
@@ -126,6 +126,22 @@ abbas|عباس
 abdulaziz abdelaziz|عبد العزيز
 abdulrahman abderrahmane abdirahman|عبد الرحمن
 hadi|هادي
+fattah fatah|فتاح
+madjid majeed|مجيد
+kerim krim|كريم
+hak haq|حق
+sisi|سيسي
+salam|سلام
+ghani|غني
+jalil|جليل
+hafiz hafez|حافظ
+habibullah|حبيب الله
+nurud nour noor|نور
+siraj|سراج
+mourad murad|مراد
+yacine|ياسين
+kuwari|كواري
+jadan jadaan|جدعان
 mahdi|مهدي
 reza|رضا
 masoud massoud masud|مسعود
@@ -203,6 +219,12 @@ def _word(w, iso):
     arab = iso in ARAB
     if w in COMMON:
         return COMMON[w]
+    m = re.match(r"(abdel|abdul|abdal|abdol)(\w{3,})$", w)  # Abdelfattah, Abdulkarim
+    if m:
+        return "عبد ال" + _word(m.group(2), iso)
+    m = re.match(r"(\w{3,}?)(ul|ud|ed|ad|ur|ir|ue|e)?(d+ine?)$", w) if w.endswith(("din", "dine", "ddin", "ddine")) else None
+    if m:  # Noureddine, Sirajuddin
+        return _word(m.group(1), iso) + " الدين"
     if len(w) == 1:
         return SINGLE.get(w, "") if w not in INITIAL else INITIAL[w]
     w = re.sub(r"([bcdfghjklmnpqrstvwxyz])\1", r"\1", w)
@@ -334,6 +356,26 @@ class Wikidata:
         """Current head of state/government: tolerant of spelling differences."""
         best = max(((similar(name, en), q, ar) for q, en, ar in self.heads.get(iso, [])), default=None)
         return (best[1], best[2]) if best and best[0] >= 0.72 else None
+
+    def by_article(self, titles):
+        """Arabic names for known English Wikipedia articles: an exact match, no guessing."""
+        have = self.cache.setdefault("_articles", {})
+        today = date.today()
+        need = [t for t in dict.fromkeys(titles) if t and (t not in have or
+                (today - date.fromisoformat(have[t]["checked"])).days >= (REFRESH_DAYS if have[t]["ar"] else RETRY_DAYS))]
+        for i in range(0, len(need), 50):
+            if not self.alive():
+                break
+            part = need[i:i + 50]
+            data = self._get(API, {"action": "wbgetentities", "sites": "enwiki", "titles": "|".join(part), "format": "json",
+                                   "props": "labels|sitelinks", "languages": "ar", "sitefilter": "enwiki"})
+            if data is None:
+                continue
+            found = {e.get("sitelinks", {}).get("enwiki", {}).get("title"): e.get("labels", {}).get("ar", {}).get("value")
+                     for e in data.get("entities", {}).values()}
+            for t in part:
+                have[t] = {"ar": found.get(t), "checked": today.isoformat()}
+        return {t: have[t]["ar"] for t in titles if t in have and have[t]["ar"]}
 
     def lookup(self, name, iso, today=None):
         """Returns a cache entry {qid, ar, checked}; None when out of time or offline."""
