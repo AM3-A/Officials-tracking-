@@ -145,7 +145,7 @@ class WholeRun(unittest.TestCase):
 
     def run_it(self):
         with mock.patch.object(cia, "Client", Fake), mock.patch.object(
-                sys, "argv", ["x", "--data", str(self.d), "--site", str(self.s), "--wikidata-minutes", "0"]):
+                sys, "argv", ["x", "--data", str(self.d), "--site", str(self.s), "--wikidata-minutes", "0", "--no-sources", "--full"]):
             update.main()
         return json.loads((self.d / "officials.json").read_text(encoding="utf-8"))
 
