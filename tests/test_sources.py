@@ -93,6 +93,15 @@ class Reading(unittest.TestCase):
         sources.add_dates(c, d)
         self.assertEqual([x["since"] for x in c], ["2026-03-27", "2015-01-23"])
 
+    def test_dates_with_the_year_in_the_heading(self):
+        head = '<tr><th>Assumed office</th><th>Leader</th><th>State</th><th>Office</th></tr>'
+        t = (f'<h3>2010–2014</h3><table>{head}<tr><td>14 March 2003</td><td>{A("Erdogan")}</td><td>{A("Turkey")}</td><td><ul><li>Prime Minister: 14 March 2003 – 28 August 2014</li>'
+             f'<li>President: 28 August 2014 – present</li></ul></td></tr></table>'
+             f'<h3>2022</h3><table>{head}<tr><td>27 September</td><td>{A("Mohammed bin Salman")}</td><td>{A("Saudi Arabia")}</td><td>Prime Minister<sup>[a]</sup></td></tr></table>')
+        c = [claim("state", "Erdogan", slug="turkey", title="Erdogan"), claim("pm", "Mohammed bin Salman", slug="saudi-arabia", title="Mohammed bin Salman")]
+        sources.add_dates(c, sources.parse_dates(t, PLACES))
+        self.assertEqual([x["since"] for x in c], ["2014-08-28", "2022-09-27"])
+
     def test_ministers(self):
         c = sources.parse_ministers(ministers([
             ("Afghanistan", f'{A("Nasir Akhund")} (acting)', "30 May 2023"), ("Andorra", '<a href="/w/index.php?title=Cesar_Marquina&redlink=1" class="new">Cesar Marquina</a>', "January 2023"),
@@ -123,18 +132,24 @@ class Reading(unittest.TestCase):
         member("Antigua and Barbuda +", ["Hon. Gaston Browne, MP", "Prime Minister and Minister of Finance and", "Corporate Governance", "Ministry of Finance"], ["Ms. Rasona Davis-Crump", "Financial Secretary", "Ministry of Finance"])
         member("Bulgaria", ["H.E. Galab Donev", "Deputy Prime Minister and Minister of", "Finance"], ["Mr. Radoslav Milenkov", "Deputy Governor", "Bulgarian National Bank"])
         member("Chad", ["H.E. Tahir Hamid Nguilin", "State Minister, Minister of Finance, Budget,", "Economy"], ["Ms. Fatima Haram Acyl", "Minister Delegate to the Minister of Finance,"])
+        member("Malaysia", ["H.E. Amir Hamzah Azizan", "Minister of Finance II"], ["Mr. A B", "Secretary General"])
+        member("Nicaragua", ["Hon. Nicolas Espinoza", "Viceminister of Finance and Public Credit"], ["Mr. C D", "Director"])
+        y[0] += 40; line(.037, "Mozambique", dy=3); line(.24, "H.E. Carla Alexandra Oliveira", True); y[0] += 14
+        line(.24, "Fernandes Loveira", True); y[0] += 14; line(.24, "Minister of Finance"); y[0] += 14
         member("Saudi Arabia", ["H.E. Mohammed A. Al-Jadaan", "Minister of Finance"], ["Mr. Ayman Mohammed Alsayari", "Governor", "Saudi Central Bank"])
         y[0] += 40; line(.03, "* Not a member of IFC."); line(.75, "Corporate Secretariat"); y[0] += 14; line(.75, "December 22, 2026")
         c = sources.parse_bank([W], PLACES)
         self.assertEqual({(x["slug"], x["role"], x["name"], x["as_of"]) for x in c}, {
             ("algeria", "finance", "Mohammed Lamine Lebbou", "2026-12-22"), ("angola", "finance", "Vera Daves de Sousa", "2026-12-22"),
             ("antigua-and-barbuda", "finance", "Gaston Browne", "2026-12-22"), ("bulgaria", "finance", "Galab Donev", "2026-12-22"), ("chad", "finance", "Tahir Hamid Nguilin", "2026-12-22"),
+            ("mozambique", "finance", "Carla Alexandra Oliveira Fernandes Loveira", "2026-12-22"),
             ("saudi-arabia", "finance", "Mohammed A. Al-Jadaan", "2026-12-22"), ("saudi-arabia", "bank", "Ayman Mohammed Alsayari", "2026-12-22")})
 
     def test_same_person(self):
         for a, b in [("Abdelfattah Elsisi", "Abdel Fattah el-Sisi"), ("Abd-al-Hamid Dubaybah", "Abdul Hamid Dbeibeh"), ("Muhammad al-Jadan", "Mohammed Al-Jadaan"),
                      ("Abdulaziz bin Saud Al Saud", "Abd Al-Aziz bin Saud bin Nayif bin Abd al-Aziz Al Saud"), ("Abdullah Al-Swaha", "Abdallah al-Swaha"),
-                     ("Ishiba Shigeru", "Shigeru Ishiba"), ("Rashid Bughfa", "Rashed Abughufa"), ("Joao Manuel Goncalves Lourenco", "João Lourenço")]:
+                     ("Ishiba Shigeru", "Shigeru Ishiba"), ("Rashid Bughfa", "Rashed Abughufa"), ("Alyaksandr Turchyn", "Alexander Turchin"), ("Ferdinand Marcos Jr.", "Bongbong Marcos"),
+                     ("La’Aulialemalietoa Leuatea Polataivao Schmidt", "Laʻauli Leuatea Schmidt"), ("Yitzhak Goldknopf", "Isaac Goldknopf"), ("Joao Manuel Goncalves Lourenco", "João Lourenço")]:
             self.assertTrue(sources.same_person(a, b), (a, b))
         for a, b in [("Salman bin Abd al-Aziz Al Saud", "Mohammed bin Salman"), ("Seedy Keita", "Mambury Njie"), ("Ali Hoseini-Khamenei", "Mojtaba Khamenei"),
                      ("Ahmad Nawaf al-Sabah", "Ahmad Abdullah Al-Sabah"), ("Kim Jong Un", "Kim Jong Il")]:
@@ -165,6 +180,27 @@ class Deciding(unittest.TestCase):
         self.assertEqual(out[0][1:], ("Brand New", "newer"))
         out, _ = result("2024-04-20", [("Minister of Finance", "Old Name")], [claim("finance", "Temenuzhka Petkova", "2025-01-16"), claim("finance", "Galab Donev", None, "World Bank", "2026-12-22")])
         self.assertEqual(out[0][1:], ("Galab Donev", "newer"))
+
+    def test_right_row_is_chosen(self):
+        out, _ = result("2026-07-23", [("Chancellor of the Exchequer", "John Healey"), ("Chief Secretary to the Treasury", "Emma Reynolds")], [claim("finance", "John Healy", None, "World Bank", "2026-12-22")])
+        self.assertEqual([x[1:] for x in out], [("John Healey", "same"), ("Emma Reynolds", "")])
+        out, _ = result("2026-08-17", [("Minister for Finance", "Katy Gallagher"), ("Treasurer", "Jim Chalmers")], [claim("finance", "Jim Chalmers", None, "World Bank", "2026-12-22")])
+        self.assertEqual([x[1:] for x in out], [("Katy Gallagher", ""), ("Jim Chalmers", "same")])
+        out, _ = result("2025-12-15", [("Minister of Social Affairs & Micro-Finance", "Veronique Tognifode"), ("Minister of State in Charge of Economy & Finance", "Romuald Wadagni")],
+                        [claim("finance", "Aristide Medenou", None, "World Bank", "2026-12-22")])
+        self.assertEqual([x[1:] for x in out], [("Veronique Tognifode", ""), ("Aristide Medenou", "newer")])
+        out, _ = result("2026-10-08", [("Minister of Economy & Energy", "Istvan Kapitany"), ("Min of Finance", "Andras Karman")], [claim("finance", "András Kármán", None, "World Bank", "2026-12-22")])
+        self.assertEqual([x[1:] for x in out], [("Istvan Kapitany", ""), ("Andras Karman", "same")])
+
+    def test_lagging_official_list_is_only_flagged(self):
+        # Cornwall was minister in 2023; the CIA page of November 2026 already has his successor.
+        out, _ = result("2026-11-23", [("Minister for Finance", "David E. Andrew")], [claim("finance", "Dennis Cornwall", "2023-04-28"), claim("finance", "Dennis Cornwall", None, "World Bank", "2026-12-22")])
+        self.assertEqual(out[0][1:], ("David E. Andrew", "conflict"))
+
+    def test_minister_of_a_replaced_government_is_not_used(self):
+        out, _ = result("2022-09-21", [("Prime Minister", "Ulisses Correia E Silva"), ("Minister of Health", "Old Health")],
+                        [claim("pm", "Francisco Carvalho", "2026-06-19"), claim("min:health", "Middle One", "2022-10-25", "Wikidata")])
+        self.assertEqual(out[1][1:], ("Old Health", "outdated"))
 
     def test_new_government_marks_the_rest(self):
         out, changed = result("2025-05-23", [("Prime Minister", "Ishiba Shigeru"), ("Minister of Finance", "Kato Katsunobu"), ("Minister of Health, Labor, & Welfare", "Fukuoka Takamaro")],
