@@ -783,59 +783,154 @@
   ]
  },
  "_heads": {
-  "TL": [
+  "SU": [
    [
-    "Q11665",
-    "José Ramos-Horta",
-    "جوزيه راموس هورتا"
+    "Q855",
+    "Joseph Stalin",
+    "يوسف ستالين"
    ],
    [
-    "Q11509",
-    "Xanana Gusmão",
-    "شانانا غوسمان"
+    "Q714552",
+    "Ivan Silayev",
+    "إيفان سيلاييف"
+   ],
+   [
+    "Q1394",
+    "Vladimir Lenin",
+    "فلاديمير لينين"
+   ],
+   [
+    "Q35314",
+    "Nikita Khrushchev",
+    "نيكيتا خروتشوف"
+   ],
+   [
+    "Q132899",
+    "Vyacheslav Molotov",
+    "فياتشيسلاف مولوتوف"
+   ],
+   [
+    "Q48093",
+    "Nikolai Bulganin",
+    "نيكولاي بولجانين"
+   ],
+   [
+    "Q202770",
+    "Aleksey Nikolayevich Kosygin",
+    "ألكسي كوسيغين"
+   ],
+   [
+    "Q366524",
+    "Nikolai Ryzhkov",
+    "نيقولاي ريجكوف"
+   ],
+   [
+    "Q435367",
+    "Valentin Pavlov",
+    "فالنتين بافلوف"
+   ],
+   [
+    "Q180588",
+    "Georgy Malenkov",
+    "جورجي مالينكوف"
+   ],
+   [
+    "Q294339",
+    "Alexei Rykov",
+    "ألكسي ريكوف"
+   ],
+   [
+    "Q315518",
+    "Nikolay Aleksandrovich Tikhonov",
+    "نيكولاي تيخونوف"
+   ],
+   [
+    "Q30487",
+    "Mikhail Gorbachev",
+    "ميخائيل غورباتشوف"
+   ],
+   [
+    "Q44071",
+    "Yuri Andropov",
+    "يوري أندروبوف"
+   ],
+   [
+    "Q127442",
+    "Konstantin Chernenko",
+    "قسطنطين تشيرنينكو"
+   ],
+   [
+    "Q152738",
+    "Anastas Mikoyan",
+    "أنستاس ميكويان"
+   ],
+   [
+    "Q184267",
+    "Andrei Gromyko",
+    "أندري جروميكو"
+   ],
+   [
+    "Q186185",
+    "Kliment Voroshilov",
+    "كليمنت فوروشيلوف"
+   ],
+   [
+    "Q229828",
+    "Mikhail Ivanovich Kalinin",
+    "ميخائيل كالينين"
+   ],
+   [
+    "Q295781",
+    "Mykola Pidhornyi",
+    "نيكولاي بودجورني"
+   ],
+   [
+    "Q765165",
+    "Leonid Brezhnev",
+    "ليونيد بريجنيف"
    ]
   ],
-  "PS": [
+  "TG": [
    [
-    "Q127998",
-    "Mahmoud Abbas",
-    "محمود عباس"
+    "Q4414",
+    "Faure Essozimna Gnassingbé",
+    "فور غناسينغبي"
    ],
    [
-    "Q20423278",
-    "Mohammad Mustafa",
-    "محمد مصطفى"
+    "Q6169516",
+    "Jean-Lucien Savi de Tové",
+    "جان لوسيان سافي دي توفي"
    ]
   ],
-  "US": [
+  "UZ": [
    [
-    "Q22686",
-    "Donald Trump",
-    "دونالد ترمب"
+    "Q57808",
+    "Shavkat Mirziyoyev",
+    "شوكت ميرضيايف"
    ],
    [
-    "Q22686",
-    "Donald Trump",
-    "دونالد ترمب"
+    "Q57808",
+    "Shavkat Mirziyoyev",
+    "شوكت ميرضيايف"
    ]
   ],
-  "CN": [
+  "MC": [
    [
-    "Q15031",
-    "Xi Jinping",
-    "شي جين بينغ"
+    "Q3910",
+    "Albert II, Prince of Monaco",
+    "ألبير الثاني من موناكو"
    ],
    [
-    "Q4414390",
-    "Li Qiang",
-    "لي تشيانغ"
+    "Q29934395",
+    "Christophe Mirmand",
+    "كريستوف ميرماند"
    ]
   ],
   "DD": [
    [
-    "Q2610",
-    "Willi Stoph",
-    "فيلي شتوف"
+    "Q2607",
+    "Erich Honecker",
+    "إريش هونيكر"
    ],
    [
     "Q2601",
@@ -848,14 +943,14 @@
     "ايكون كرينز"
    ],
    [
+    "Q2610",
+    "Willi Stoph",
+    "فيلي شتوف"
+   ],
+   [
     "Q2628",
     "Walter Ulbricht",
     "فالتر أولبريشت"
-   ],
-   [
-    "Q2607",
-    "Erich Honecker",
-    "إريش هونيكر"
    ],
    [
     "Q57232",
@@ -873,403 +968,19 @@
     "لوتار دي ميزير"
    ],
    [
-    "Q2610",
-    "Willi Stoph",
-    "فيلي شتوف"
-   ],
-   [
     "Q77210",
     "Otto Grotewohl",
     "أوتو جروتول"
    ],
    [
+    "Q2610",
+    "Willi Stoph",
+    "فيلي شتوف"
+   ],
+   [
     "Q57241",
     "Hans Modrow",
     "هانز مودرو"
-   ]
-  ],
-  "SU": [
-   [
-    "Q855",
-    "Joseph Stalin",
-    "يوسف ستالين"
-   ],
-   [
-    "Q30487",
-    "Mikhail Gorbachev",
-    "ميخائيل غورباتشوف"
-   ],
-   [
-    "Q1394",
-    "Vladimir Lenin",
-    "فلاديمير لينين"
-   ],
-   [
-    "Q132899",
-    "Vyacheslav Molotov",
-    "فياتشيسلاف مولوتوف"
-   ],
-   [
-    "Q714552",
-    "Ivan Silayev",
-    "إيفان سيلاييف"
-   ],
-   [
-    "Q35314",
-    "Nikita Khrushchev",
-    "نيكيتا خروتشوف"
-   ],
-   [
-    "Q48093",
-    "Nikolai Bulganin",
-    "نيكولاي بولجانين"
-   ],
-   [
-    "Q180588",
-    "Georgy Malenkov",
-    "جورجي مالينكوف"
-   ],
-   [
-    "Q44071",
-    "Yuri Andropov",
-    "يوري أندروبوف"
-   ],
-   [
-    "Q202770",
-    "Aleksey Nikolayevich Kosygin",
-    "ألكسي كوسيغين"
-   ],
-   [
-    "Q294339",
-    "Alexei Rykov",
-    "ألكسي ريكوف"
-   ],
-   [
-    "Q315518",
-    "Nikolay Aleksandrovich Tikhonov",
-    "نيكولاي تيخونوف"
-   ],
-   [
-    "Q152738",
-    "Anastas Mikoyan",
-    "أنستاس ميكويان"
-   ],
-   [
-    "Q366524",
-    "Nikolai Ryzhkov",
-    "نيقولاي ريجكوف"
-   ],
-   [
-    "Q435367",
-    "Valentin Pavlov",
-    "فالنتين بافلوف"
-   ],
-   [
-    "Q186185",
-    "Kliment Voroshilov",
-    "كليمنت فوروشيلوف"
-   ],
-   [
-    "Q127442",
-    "Konstantin Chernenko",
-    "قسطنطين تشيرنينكو"
-   ],
-   [
-    "Q229828",
-    "Mikhail Ivanovich Kalinin",
-    "ميخائيل كالينين"
-   ],
-   [
-    "Q184267",
-    "Andrei Gromyko",
-    "أندري جروميكو"
-   ],
-   [
-    "Q765165",
-    "Leonid Brezhnev",
-    "ليونيد بريجنيف"
-   ],
-   [
-    "Q295781",
-    "Mykola Pidhornyi",
-    "نيكولاي بودجورني"
-   ]
-  ],
-  "KE": [
-   [
-    "Q195725",
-    "William Ruto",
-    "وليام روتو"
-   ],
-   [
-    "Q195725",
-    "William Ruto",
-    "وليام روتو"
-   ]
-  ],
-  "UZ": [
-   [
-    "Q57808",
-    "Shavkat Mirziyoyev",
-    "شوكت ميرضيايف"
-   ],
-   [
-    "Q57808",
-    "Shavkat Mirziyoyev",
-    "شوكت ميرضيايف"
-   ]
-  ],
-  "ZW": [
-   [
-    "Q510523",
-    "Emmerson Mnangagwa",
-    "إمرسون منانغاغوا"
-   ],
-   [
-    "Q510523",
-    "Emmerson Mnangagwa",
-    "إمرسون منانغاغوا"
-   ]
-  ],
-  "NU": [
-   [
-    "Q19876617",
-    "Dalton Tagelagi",
-    "دالتون تاجيلاجي"
-   ],
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ]
-  ],
-  "CH": [
-   [
-    "Q30917",
-    "Swiss Federal Council",
-    "المجلس الاتحادي السويسري"
-   ],
-   [
-    "Q30917",
-    "Swiss Federal Council",
-    "المجلس الاتحادي السويسري"
-   ]
-  ],
-  "BR": [
-   [
-    "Q37181",
-    "Luiz Inácio Lula da Silva",
-    "لويس إيناسيو لولا دا سيلفا"
-   ],
-   [
-    "Q37181",
-    "Luiz Inácio Lula da Silva",
-    "لويس إيناسيو لولا دا سيلفا"
-   ]
-  ],
-  "MY": [
-   [
-    "Q299574",
-    "Anwar Ibrahim",
-    "أنور إبراهيم"
-   ],
-   [
-    "Q2657043",
-    "Ibrahim Iskandar of Johor",
-    "إبراهيم إسماعيل"
-   ]
-  ],
-  "TR": [
-   [
-    "Q39259",
-    "Recep Tayyip Erdoğan",
-    "رجب طيب أردوغان"
-   ],
-   [
-    "Q39259",
-    "Recep Tayyip Erdoğan",
-    "رجب طيب أردوغان"
-   ]
-  ],
-  "XK": [
-   [
-    "Q441633",
-    "Albin Kurti",
-    "البين كورتي"
-   ]
-  ],
-  "RU": [
-   [
-    "Q7747",
-    "Vladimir Putin",
-    "فلاديمير بوتين"
-   ],
-   [
-    "Q4298520",
-    "Mikhail Mishustin",
-    "ميخائيل ميشوستين"
-   ]
-  ],
-  "BY": [
-   [
-    "Q2866",
-    "Alexander Lukashenka",
-    "ألكسندر لوكاشينكو"
-   ],
-   [
-    "Q56235580",
-    "Alexander Turchyn",
-    "ألكسندر تورشين"
-   ]
-  ],
-  "TG": [
-   [
-    "Q4414",
-    "Faure Essozimna Gnassingbé",
-    "فور غناسينغبي"
-   ],
-   [
-    "Q6169516",
-    "Jean-Lucien Savi de Tové",
-    "جان لوسيان سافي دي توفي"
-   ]
-  ],
-  "IL": [
-   [
-    "Q796885",
-    "Gadi Eisenkot",
-    "غادي أيزنكوت"
-   ],
-   [
-    "Q983258",
-    "Isaac Herzog",
-    "إسحاق هرتسوغ"
-   ]
-  ],
-  "GH": [
-   [
-    "Q718601",
-    "Nana Akufo-Addo",
-    "نانا أكوفو أدو"
-   ],
-   [
-    "Q50678",
-    "John Mahama",
-    "جون دراماني ماهاما"
-   ]
-  ],
-  "IN": [
-   [
-    "Q1058",
-    "Narendra Modi",
-    "ناريندرا مودي"
-   ],
-   [
-    "Q19901232",
-    "Droupadi Murmu",
-    "دروبدي مرمو"
-   ]
-  ],
-  "IE": [
-   [
-    "Q920403",
-    "Micheál Martin",
-    "مايكل مارتن"
-   ],
-   [
-    "Q5052598",
-    "Catherine Connolly",
-    "كاثرين كونولي"
-   ]
-  ],
-  "CA": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ],
-   [
-    "Q192533",
-    "Mark Carney",
-    "مارك كارني"
-   ]
-  ],
-  "GB": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ],
-   [
-    "Q269909",
-    "Andy Burnham",
-    "أندي بيرنهام"
-   ]
-  ],
-  "AU": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ],
-   [
-    "Q335697",
-    "Anthony Albanese",
-    "أنتوني ألبانيز"
-   ]
-  ],
-  "GD": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ]
-  ],
-  "AG": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ],
-   [
-    "Q17177542",
-    "Gaston Browne",
-    "غاستون براون"
-   ]
-  ],
-  "JE": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ]
-  ],
-  "KY": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ]
-  ],
-  "CK": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ]
-  ],
-  "CC": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ]
-  ],
-  "TK": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
    ]
   ],
   "JM": [
@@ -1284,6 +995,346 @@
     "تشارلز الثالث"
    ]
   ],
+  "MY": [
+   [
+    "Q299574",
+    "Anwar Ibrahim",
+    "أنور إبراهيم"
+   ],
+   [
+    "Q2657043",
+    "Ibrahim Iskandar of Johor",
+    "إبراهيم إسماعيل"
+   ]
+  ],
+  "NL": [
+   [
+    "Q28860866",
+    "Rob Jetten",
+    "روب يتن"
+   ],
+   [
+    "Q154952",
+    "William Alexander of the Netherlands",
+    "فيليم ألكسندر"
+   ]
+  ],
+  "FK": [
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "US": [
+   [
+    "Q22686",
+    "Donald Trump",
+    "دونالد ترمب"
+   ],
+   [
+    "Q22686",
+    "Donald Trump",
+    "دونالد ترمب"
+   ]
+  ],
+  "PS": [
+   [
+    "Q127998",
+    "Mahmoud Abbas",
+    "محمود عباس"
+   ],
+   [
+    "Q20423278",
+    "Mohammad Mustafa",
+    "محمد مصطفى"
+   ]
+  ],
+  "TL": [
+   [
+    "Q11509",
+    "Xanana Gusmão",
+    "شانانا غوسمان"
+   ],
+   [
+    "Q11665",
+    "José Ramos-Horta",
+    "جوزيه راموس هورتا"
+   ]
+  ],
+  "ZW": [
+   [
+    "Q510523",
+    "Emmerson Mnangagwa",
+    "إمرسون منانغاغوا"
+   ],
+   [
+    "Q510523",
+    "Emmerson Mnangagwa",
+    "إمرسون منانغاغوا"
+   ]
+  ],
+  "GH": [
+   [
+    "Q718601",
+    "Nana Akufo-Addo",
+    "نانا أكوفو أدو"
+   ],
+   [
+    "Q50678",
+    "John Mahama",
+    "جون دراماني ماهاما"
+   ]
+  ],
+  "KE": [
+   [
+    "Q195725",
+    "William Ruto",
+    "وليام روتو"
+   ],
+   [
+    "Q195725",
+    "William Ruto",
+    "وليام روتو"
+   ]
+  ],
+  "CH": [
+   [
+    "Q30917",
+    "Swiss Federal Council",
+    "المجلس الاتحادي السويسري"
+   ],
+   [
+    "Q30917",
+    "Swiss Federal Council",
+    "المجلس الاتحادي السويسري"
+   ]
+  ],
+  "XK": [
+   [
+    "Q441633",
+    "Albin Kurti",
+    "البين كورتي"
+   ]
+  ],
+  "KH": [
+   [
+    "Q57319",
+    "Norodom Sihamoni",
+    "نورودوم سيهاموني"
+   ],
+   [
+    "Q13024351",
+    "Hun Manet",
+    "هون مانيت"
+   ]
+  ],
+  "NU": [
+   [
+    "Q19876617",
+    "Dalton Tagelagi",
+    "دالتون تاجيلاجي"
+   ],
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "IN": [
+   [
+    "Q1058",
+    "Narendra Modi",
+    "ناريندرا مودي"
+   ],
+   [
+    "Q19901232",
+    "Droupadi Murmu",
+    "دروبدي مرمو"
+   ]
+  ],
+  "ER": [
+   [
+    "Q57348",
+    "Isaias Afwerki",
+    "أسياس أفورقي"
+   ],
+   [
+    "Q57348",
+    "Isaias Afwerki",
+    "أسياس أفورقي"
+   ]
+  ],
+  "AZ": [
+   [
+    "Q57371",
+    "Ilham Aliyev",
+    "إلهام علييف"
+   ],
+   [
+    "Q12850075",
+    "Ali Asadov",
+    "علي أسدوف"
+   ]
+  ],
+  "HR": [
+   [
+    "Q11685764",
+    "Andrej Plenković",
+    "أندريه بلينكوفيتش"
+   ],
+   [
+    "Q57687",
+    "Zoran Milanović",
+    "زوران ميلانوفيتش"
+   ]
+  ],
+  "CF": [
+   [
+    "Q57758",
+    "Faustin-Archange Touadéra",
+    "فوستان آرشانج تواديرا"
+   ]
+  ],
+  "IL": [
+   [
+    "Q796885",
+    "Gadi Eisenkot",
+    "غادي أيزنكوت"
+   ],
+   [
+    "Q983258",
+    "Isaac Herzog",
+    "إسحاق هرتسوغ"
+   ]
+  ],
+  "WS": [
+   [
+    "Q5446290",
+    "Fiamē Naomi Mataʻafa",
+    "فيامي نعومي ماتافا"
+   ],
+   [
+    "Q32014514",
+    "Va'aletoa Sualauvi II",
+    "فآليتوا سوالافي الثاني"
+   ]
+  ],
+  "IE": [
+   [
+    "Q920403",
+    "Micheál Martin",
+    "مايكل مارتن"
+   ],
+   [
+    "Q5052598",
+    "Catherine Connolly",
+    "كاثرين كونولي"
+   ]
+  ],
+  "GQ": [
+   [
+    "Q57385",
+    "Teodoro Obiang",
+    "تيودورو أوبيانغ"
+   ]
+  ],
+  "BR": [
+   [
+    "Q37181",
+    "Luiz Inácio Lula da Silva",
+    "لويس إيناسيو لولا دا سيلفا"
+   ],
+   [
+    "Q37181",
+    "Luiz Inácio Lula da Silva",
+    "لويس إيناسيو لولا دا سيلفا"
+   ]
+  ],
+  "EE": [
+   [
+    "Q1789192",
+    "Kristen Michal",
+    "كريستين ميشال"
+   ],
+   [
+    "Q16407395",
+    "Ülle Madise",
+    "أولي ماديس"
+   ]
+  ],
+  "GF": [
+   [
+    "Q3108632",
+    "Rodolphe Alexandre",
+    "رودولف ألكسندر"
+   ]
+  ],
+  "MM": [
+   [
+    "Q3462649",
+    "Min Aung Hlaing",
+    "مين أونغ هلاينغ"
+   ],
+   [
+    "Q3331362",
+    "Myint Swe",
+    "مينت سوي"
+   ]
+  ],
+  "BH": [
+   [
+    "Q58140",
+    "Salman bin Hamad, Crown Prince of Bahrain",
+    "سلمان بن حمد آل خليفة"
+   ],
+   [
+    "Q57352",
+    "Hamad II of Bahrain",
+    "حمد بن عيسى بن سلمان آل خليفة"
+   ]
+  ],
+  "TR": [
+   [
+    "Q39259",
+    "Recep Tayyip Erdoğan",
+    "رجب طيب أردوغان"
+   ],
+   [
+    "Q39259",
+    "Recep Tayyip Erdoğan",
+    "رجب طيب أردوغان"
+   ]
+  ],
+  "AE": [
+   [
+    "Q57655",
+    "Mohammed bin Rashid Al Maktoum",
+    "محمد بن راشد آل مكتوم"
+   ],
+   [
+    "Q1951896",
+    "Mohammed Bin Zayed Al Nahyan",
+    "محمد بن زايد آل نهيان"
+   ]
+  ],
+  "DJ": [
+   [
+    "Q57683",
+    "Dileita Mohamed Dileita",
+    "دليطة محمد دليطة"
+   ],
+   [
+    "Q10522744",
+    "Abdoulkader Kamil Mohamed",
+    "عبد القادر كميل محمد"
+   ],
+   [
+    "Q57390",
+    "Ismail Omar Guelleh",
+    "إسماعيل عمر جيلي"
+   ]
+  ],
   "SI": [
    [
     "Q57627",
@@ -1294,6 +1345,233 @@
     "Q12797332",
     "Nataša Pirc Musar",
     "ناتاشا بيرك موزار"
+   ]
+  ],
+  "BY": [
+   [
+    "Q2866",
+    "Alexander Lukashenka",
+    "ألكسندر لوكاشينكو"
+   ],
+   [
+    "Q56235580",
+    "Alexander Turchyn",
+    "ألكسندر تورشين"
+   ]
+  ],
+  "RU": [
+   [
+    "Q7747",
+    "Vladimir Putin",
+    "فلاديمير بوتين"
+   ],
+   [
+    "Q4298520",
+    "Mikhail Mishustin",
+    "ميخائيل ميشوستين"
+   ]
+  ],
+  "JO": [
+   [
+    "Q57464",
+    "Abdullah II of Jordan",
+    "عبد الله الثاني بن الحسين"
+   ],
+   [
+    "Q97011032",
+    "Jafar Hassan",
+    "جعفر حسان"
+   ]
+  ],
+  "FI": [
+   [
+    "Q503143",
+    "Alexander Stubb",
+    "ألكسندر ستوب"
+   ],
+   [
+    "Q6029546",
+    "Petteri Orpo",
+    "بيتري أوربو"
+   ]
+  ],
+  "TT": [
+   [
+    "Q57712",
+    "Kamla Persad-Bissessar",
+    "كاملا بيرساد-بيسيسار"
+   ],
+   [
+    "Q97400315",
+    "Christine Kangaloo",
+    "كريستين كانجالو"
+   ]
+  ],
+  "DM": [
+   [
+    "Q57823",
+    "Roosevelt Skerrit",
+    "روزفلت سكريت"
+   ]
+  ],
+  "VN": [
+   [
+    "Q10806940",
+    "Phạm Minh Chính",
+    "فام مينه تشين"
+   ],
+   [
+    "Q10831196",
+    "Tô Lâm",
+    "تو لام"
+   ]
+  ],
+  "FJ": [
+   [
+    "Q981549",
+    "Sitiveni Rabuka",
+    "سيتيفيني رابوكا"
+   ],
+   [
+    "Q109012733",
+    "Wiliame Katonivere",
+    "وليام كاتونيفيري"
+   ]
+  ],
+  "PF": [
+   [
+    "Q1106890",
+    "Édouard Fritch",
+    "إدوارد فريتش"
+   ]
+  ],
+  "AW": [
+   [
+    "Q1268462",
+    "Mike Eman",
+    "مايك إيمان"
+   ],
+   [
+    "Q154952",
+    "William Alexander of the Netherlands",
+    "فيليم ألكسندر"
+   ]
+  ],
+  "OM": [
+   [
+    "Q12250314",
+    "Haitham bin Tarik Al Said",
+    "هيثم بن طارق"
+   ],
+   [
+    "Q12250314",
+    "Haitham bin Tarik Al Said",
+    "هيثم بن طارق"
+   ]
+  ],
+  "GL": [
+   [
+    "Q1004037",
+    "Frederik X of Denmark",
+    "فريدريك العاشر"
+   ],
+   [
+    "Q16262782",
+    "Jens-Frederik Nielsen",
+    "ينس فريدريك نيلسن"
+   ]
+  ],
+  "FO": [
+   [
+    "Q1004037",
+    "Frederik X of Denmark",
+    "فريدريك العاشر"
+   ]
+  ],
+  "SS": [
+   [
+    "Q57315",
+    "Salva Kiir Mayardit",
+    "سالفا كير"
+   ],
+   [
+    "Q57315",
+    "Salva Kiir Mayardit",
+    "سالفا كير"
+   ]
+  ],
+  "LA": [
+   [
+    "Q58323",
+    "Thongloun Sisoulith",
+    "ثونجلون سيسوليث"
+   ]
+  ],
+  "GB": [
+   [
+    "Q269909",
+    "Andy Burnham",
+    "أندي بيرنهام"
+   ],
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "TH": [
+   [
+    "Q13026319",
+    "Paetongtarn Shinawatra",
+    "باتونجتارن شيناواترا"
+   ],
+   [
+    "Q548733",
+    "Rama X of Thailand",
+    "فاجيرالونغكورن"
+   ]
+  ],
+  "TZ": [
+   [
+    "Q16193885",
+    "Samia Suluhu Hassan",
+    "سامية حسن"
+   ],
+   [
+    "Q16193885",
+    "Samia Suluhu Hassan",
+    "سامية حسن"
+   ]
+  ],
+  "MK": [
+   [
+    "Q46675558",
+    "Hristijan Mickoski",
+    "خريستيان ميتسكوفسكي"
+   ]
+  ],
+  "CY": [
+   [
+    "Q48905549",
+    "Nicos Christodoulides",
+    "نيكوس كريستودوليدس"
+   ],
+   [
+    "Q48905549",
+    "Nicos Christodoulides",
+    "نيكوس كريستودوليدس"
+   ]
+  ],
+  "CA": [
+   [
+    "Q192533",
+    "Mark Carney",
+    "مارك كارني"
+   ],
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
    ]
   ],
   "BZ": [
@@ -1434,222 +1712,28 @@
     "يوسف الحمود"
    ]
   ],
-  "AE": [
+  "MD": [
    [
-    "Q57655",
-    "Mohammed bin Rashid Al Maktoum",
-    "محمد بن راشد آل مكتوم"
+    "Q140480413",
+    "Vasile Tofan",
+    "فاسيلي توفان"
    ],
    [
-    "Q1951896",
-    "Mohammed Bin Zayed Al Nahyan",
-    "محمد بن زايد آل نهيان"
+    "Q15071069",
+    "Maia Sandu",
+    "مايا ساندو"
    ]
   ],
-  "DJ": [
+  "AU": [
    [
-    "Q57683",
-    "Dileita Mohamed Dileita",
-    "دليطة محمد دليطة"
+    "Q335697",
+    "Anthony Albanese",
+    "أنتوني ألبانيز"
    ],
    [
-    "Q57390",
-    "Ismail Omar Guelleh",
-    "إسماعيل عمر جيلي"
-   ],
-   [
-    "Q10522744",
-    "Abdoulkader Kamil Mohamed",
-    "عبد القادر كميل محمد"
-   ]
-  ],
-  "SS": [
-   [
-    "Q57315",
-    "Salva Kiir Mayardit",
-    "سالفا كير"
-   ],
-   [
-    "Q57315",
-    "Salva Kiir Mayardit",
-    "سالفا كير"
-   ]
-  ],
-  "NL": [
-   [
-    "Q28860866",
-    "Rob Jetten",
-    "روب يتن"
-   ],
-   [
-    "Q154952",
-    "William Alexander of the Netherlands",
-    "فيليم ألكسندر"
-   ]
-  ],
-  "BH": [
-   [
-    "Q58140",
-    "Salman bin Hamad, Crown Prince of Bahrain",
-    "سلمان بن حمد آل خليفة"
-   ],
-   [
-    "Q57352",
-    "Hamad II of Bahrain",
-    "حمد بن عيسى بن سلمان آل خليفة"
-   ]
-  ],
-  "ER": [
-   [
-    "Q57348",
-    "Isaias Afwerki",
-    "أسياس أفورقي"
-   ],
-   [
-    "Q57348",
-    "Isaias Afwerki",
-    "أسياس أفورقي"
-   ]
-  ],
-  "TT": [
-   [
-    "Q57712",
-    "Kamla Persad-Bissessar",
-    "كاملا بيرساد-بيسيسار"
-   ],
-   [
-    "Q97400315",
-    "Christine Kangaloo",
-    "كريستين كانجالو"
-   ]
-  ],
-  "DM": [
-   [
-    "Q57823",
-    "Roosevelt Skerrit",
-    "روزفلت سكريت"
-   ]
-  ],
-  "SE": [
-   [
-    "Q45068",
-    "Carl XVI Gustaf of Sweden",
-    "كارل السادس عشر غوستاف"
-   ],
-   [
-    "Q1780398",
-    "Ulf Kristersson",
-    "أولف كريستيرسون"
-   ]
-  ],
-  "HR": [
-   [
-    "Q11685764",
-    "Andrej Plenković",
-    "أندريه بلينكوفيتش"
-   ],
-   [
-    "Q57687",
-    "Zoran Milanović",
-    "زوران ميلانوفيتش"
-   ]
-  ],
-  "GF": [
-   [
-    "Q3108632",
-    "Rodolphe Alexandre",
-    "رودولف ألكسندر"
-   ]
-  ],
-  "MM": [
-   [
-    "Q3462649",
-    "Min Aung Hlaing",
-    "مين أونغ هلاينغ"
-   ],
-   [
-    "Q3331362",
-    "Myint Swe",
-    "مينت سوي"
-   ]
-  ],
-  "FJ": [
-   [
-    "Q981549",
-    "Sitiveni Rabuka",
-    "سيتيفيني رابوكا"
-   ],
-   [
-    "Q109012733",
-    "Wiliame Katonivere",
-    "وليام كاتونيفيري"
-   ]
-  ],
-  "PF": [
-   [
-    "Q1106890",
-    "Édouard Fritch",
-    "إدوارد فريتش"
-   ]
-  ],
-  "AW": [
-   [
-    "Q1268462",
-    "Mike Eman",
-    "مايك إيمان"
-   ],
-   [
-    "Q154952",
-    "William Alexander of the Netherlands",
-    "فيليم ألكسندر"
-   ]
-  ],
-  "QA": [
-   [
-    "Q23020336",
-    "Mohammed bin Abdulrahman Al Thani",
-    "محمد بن عبد الرحمن آل ثاني"
-   ],
-   [
-    "Q1855372",
-    "Tamim bin Hamad Al Thani",
-    "تميم بن حمد آل ثاني"
-   ]
-  ],
-  "BN": [
-   [
-    "Q57327",
-    "Hassanal Bolkiah I of Brunei",
-    "حسن البلقية"
-   ],
-   [
-    "Q57327",
-    "Hassanal Bolkiah I of Brunei",
-    "حسن البلقية"
-   ]
-  ],
-  "JP": [
-   [
-    "Q1705028",
-    "Sanae Takaichi",
-    "ساناي تاكايتشي"
-   ],
-   [
-    "Q217096",
-    "Naruhito",
-    "ناروهيتو"
-   ]
-  ],
-  "EE": [
-   [
-    "Q1789192",
-    "Kristen Michal",
-    "كريستين ميشال"
-   ],
-   [
-    "Q16407395",
-    "Ülle Madise",
-    "أولي ماديس"
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
    ]
   ],
   "KM": [
@@ -1664,119 +1748,16 @@
     "غزالي عثماني"
    ]
   ],
-  "KP": [
+  "UA": [
    [
-    "Q56226",
-    "Kim Jong-un",
-    "كيم جونغ أون"
+    "Q3874799",
+    "Volodymyr Zelenskyy",
+    "فولوديمير زيلينسكي"
    ],
    [
-    "Q16905281",
-    "Pak Thae-song",
-    "باك تاي سونغ"
-   ]
-  ],
-  "FI": [
-   [
-    "Q6029546",
-    "Petteri Orpo",
-    "بيتري أوربو"
-   ],
-   [
-    "Q503143",
-    "Alexander Stubb",
-    "ألكسندر ستوب"
-   ]
-  ],
-  "VN": [
-   [
-    "Q10806940",
-    "Phạm Minh Chính",
-    "فام مينه تشين"
-   ],
-   [
-    "Q10831196",
-    "Tô Lâm",
-    "تو لام"
-   ]
-  ],
-  "WS": [
-   [
-    "Q5446290",
-    "Fiamē Naomi Mataʻafa",
-    "فيامي نعومي ماتافا"
-   ],
-   [
-    "Q32014514",
-    "Va'aletoa Sualauvi II",
-    "فآليتوا سوالافي الثاني"
-   ]
-  ],
-  "CM": [
-   [
-    "Q57272",
-    "Paul Biya",
-    "بول بيا"
-   ],
-   [
-    "Q60441515",
-    "Joseph Ngute",
-    "جوزيف نغوت"
-   ]
-  ],
-  "PK": [
-   [
-    "Q57373",
-    "Asif Ali Zardari",
-    "آصف علي زرداري"
-   ],
-   [
-    "Q2096387",
-    "Shehbaz Sharif",
-    "شهباز شريف"
-   ]
-  ],
-  "AL": [
-   [
-    "Q316901",
-    "Edi Rama",
-    "إيدي راما"
-   ],
-   [
-    "Q107422711",
-    "Bajram Begaj",
-    "باجرام بيجاج"
-   ]
-  ],
-  "CG": [
-   [
-    "Q57418",
-    "Denis Sassou-Nguesso",
-    "ديني ساسو نغيسو"
-   ]
-  ],
-  "NI": [
-   [
-    "Q57402",
-    "Daniel Ortega",
-    "دانييل أورتيغا"
-   ],
-   [
-    "Q57402",
-    "Daniel Ortega",
-    "دانييل أورتيغا"
-   ]
-  ],
-  "GL": [
-   [
-    "Q16262782",
-    "Jens-Frederik Nielsen",
-    "ينس فريدريك نيلسن"
-   ],
-   [
-    "Q1004037",
-    "Frederik X of Denmark",
-    "فريدريك العاشر"
+    "Q124101558",
+    "Serhii Koretskyi",
+    "سيرغي كوريتسكي"
    ]
   ],
   "BE": [
@@ -1791,129 +1772,28 @@
     "فيليب ملك بلجيكا"
    ]
   ],
-  "KH": [
+  "GT": [
    [
-    "Q13024351",
-    "Hun Manet",
-    "هون مانيت"
+    "Q107254030",
+    "Bernardo Arévalo de León",
+    "برناردو أريفالو"
    ],
    [
-    "Q57319",
-    "Norodom Sihamoni",
-    "نورودوم سيهاموني"
+    "Q107254030",
+    "Bernardo Arévalo de León",
+    "برناردو أريفالو"
    ]
   ],
-  "LU": [
+  "IS": [
    [
-    "Q161319",
-    "Guillaume V, Grand Duke of Luxembourg",
-    "غليوم الخامس"
+    "Q24494577",
+    "Halla Tómasdóttir",
+    "هالا توماسدوتير"
    ],
    [
-    "Q592101",
-    "Luc Frieden",
-    "لوك فريدن"
-   ]
-  ],
-  "KZ": [
-   [
-    "Q200881",
-    "Kassym-Jomart Tokayev",
-    "قاسم جومارت توكاييف"
-   ],
-   [
-    "Q124436646",
-    "Olzhas Bektenov",
-    "أولياس بيكتينوف"
-   ]
-  ],
-  "MC": [
-   [
-    "Q29934395",
-    "Christophe Mirmand",
-    "كريستوف ميرماند"
-   ],
-   [
-    "Q3910",
-    "Albert II, Prince of Monaco",
-    "ألبير الثاني من موناكو"
-   ]
-  ],
-  "MK": [
-   [
-    "Q46675558",
-    "Hristijan Mickoski",
-    "خريستيان ميتسكوفسكي"
-   ]
-  ],
-  "CY": [
-   [
-    "Q48905549",
-    "Nicos Christodoulides",
-    "نيكوس كريستودوليدس"
-   ],
-   [
-    "Q48905549",
-    "Nicos Christodoulides",
-    "نيكوس كريستودوليدس"
-   ]
-  ],
-  "TH": [
-   [
-    "Q13026319",
-    "Paetongtarn Shinawatra",
-    "باتونجتارن شيناواترا"
-   ],
-   [
-    "Q548733",
-    "Rama X of Thailand",
-    "فاجيرالونغكورن"
-   ]
-  ],
-  "TZ": [
-   [
-    "Q16193885",
-    "Samia Suluhu Hassan",
-    "سامية حسن"
-   ],
-   [
-    "Q16193885",
-    "Samia Suluhu Hassan",
-    "سامية حسن"
-   ]
-  ],
-  "GW": [
-   [
-    "Q57424",
-    "Manuel Serifo Nhamadjo",
-    "مانويل سيريفو ناماجو"
-   ],
-   [
-    "Q627337",
-    "Rui Duarte de Barros",
-    "روي دوارتي دي باروس"
-   ],
-   [
-    "Q16855164",
-    "Umaro Sissoco Embaló",
-    "عمر سيسكو إمبالو"
-   ],
-   [
-    "Q16908893",
-    "José Mário Vaz",
-    "جوسيه ماريو فاز"
-   ]
-  ],
-  "LI": [
-   [
-    "Q57454",
-    "Hans-Adam II, Prince of Liechtenstein",
-    "هانز آدم الثاني"
-   ],
-   [
-    "Q129676165",
-    "Brigitte Haas",
-    "بريجيت هاس"
+    "Q108856371",
+    "Kristrún Mjöll Frostadóttir",
+    "كريسترون فروستادوتير"
    ]
   ],
   "ID": [
@@ -1940,35 +1820,196 @@
     "محمد السادس بن الحسن"
    ]
   ],
-  "OM": [
+  "TM": [
    [
-    "Q12250314",
-    "Haitham bin Tarik Al Said",
-    "هيثم بن طارق"
+    "Q51874548",
+    "Serdar Berdimuhamedow",
+    "سردار بردي محمدوف"
    ],
    [
-    "Q12250314",
-    "Haitham bin Tarik Al Said",
-    "هيثم بن طارق"
+    "Q51874548",
+    "Serdar Berdimuhamedow",
+    "سردار بردي محمدوف"
    ]
   ],
-  "AZ": [
+  "KP": [
    [
-    "Q12850075",
-    "Ali Asadov",
-    "علي أسدوف"
+    "Q56226",
+    "Kim Jong-un",
+    "كيم جونغ أون"
    ],
    [
-    "Q57371",
-    "Ilham Aliyev",
-    "إلهام علييف"
+    "Q16905281",
+    "Pak Thae-song",
+    "باك تاي سونغ"
    ]
   ],
-  "CW": [
+  "NI": [
+   [
+    "Q57402",
+    "Daniel Ortega",
+    "دانييل أورتيغا"
+   ],
+   [
+    "Q57402",
+    "Daniel Ortega",
+    "دانييل أورتيغا"
+   ]
+  ],
+  "QA": [
+   [
+    "Q23020336",
+    "Mohammed bin Abdulrahman Al Thani",
+    "محمد بن عبد الرحمن آل ثاني"
+   ],
+   [
+    "Q1855372",
+    "Tamim bin Hamad Al Thani",
+    "تميم بن حمد آل ثاني"
+   ]
+  ],
+  "SE": [
+   [
+    "Q1780398",
+    "Ulf Kristersson",
+    "أولف كريستيرسون"
+   ],
+   [
+    "Q45068",
+    "Carl XVI Gustaf of Sweden",
+    "كارل السادس عشر غوستاف"
+   ]
+  ],
+  "JP": [
+   [
+    "Q1705028",
+    "Sanae Takaichi",
+    "ساناي تاكايتشي"
+   ],
+   [
+    "Q217096",
+    "Naruhito",
+    "ناروهيتو"
+   ]
+  ],
+  "LK": [
+   [
+    "Q4777855",
+    "Anura Kurankan Dissanayake",
+    "أنورا كومارا ديساناياكي"
+   ],
+   [
+    "Q98298397",
+    "Harini Amarasuriya",
+    "هاريني أماراسوريا"
+   ]
+  ],
+  "MV": [
+   [
+    "Q116293030",
+    "Mohamed Muizzu",
+    "محمد معز"
+   ],
+   [
+    "Q116293030",
+    "Mohamed Muizzu",
+    "محمد معز"
+   ]
+  ],
+  "BN": [
+   [
+    "Q57327",
+    "Hassanal Bolkiah I of Brunei",
+    "حسن البلقية"
+   ],
+   [
+    "Q57327",
+    "Hassanal Bolkiah I of Brunei",
+    "حسن البلقية"
+   ]
+  ],
+  "GW": [
+   [
+    "Q627337",
+    "Rui Duarte de Barros",
+    "روي دوارتي دي باروس"
+   ],
+   [
+    "Q57424",
+    "Manuel Serifo Nhamadjo",
+    "مانويل سيريفو ناماجو"
+   ],
+   [
+    "Q16855164",
+    "Umaro Sissoco Embaló",
+    "عمر سيسكو إمبالو"
+   ],
+   [
+    "Q16908893",
+    "José Mário Vaz",
+    "جوسيه ماريو فاز"
+   ]
+  ],
+  "ZA": [
+   [
+    "Q1148669",
+    "Cyril Ramaphosa",
+    "سيريل رامافوزا"
+   ],
+   [
+    "Q1148669",
+    "Cyril Ramaphosa",
+    "سيريل رامافوزا"
+   ]
+  ],
+  "HT": [
+   [
+    "Q124846311",
+    "Transitional Presidential Council",
+    "المجلس الرئاسي الانتقالي"
+   ]
+  ],
+  "UG": [
+   [
+    "Q57274",
+    "Yoweri Museveni",
+    "يوويري موسيفيني"
+   ],
+   [
+    "Q62481397",
+    "Nabbanja Robinah",
+    "روبينا نبانجا"
+   ]
+  ],
+  "SX": [
    [
     "Q154952",
     "William Alexander of the Netherlands",
     "فيليم ألكسندر"
+   ],
+   [
+    "Q2298739",
+    "Eugene Holiday",
+    "يوجين هوليداي"
+   ]
+  ],
+  "SZ": [
+   [
+    "Q57340",
+    "Mswati III",
+    "مسواتي الثالث"
+   ]
+  ],
+  "AL": [
+   [
+    "Q316901",
+    "Edi Rama",
+    "إيدي راما"
+   ],
+   [
+    "Q107422711",
+    "Bajram Begaj",
+    "باجرام بيجاج"
    ]
   ],
   "PY": [
@@ -1995,102 +2036,6 @@
     "رشاد العليمي"
    ]
   ],
-  "ZA": [
-   [
-    "Q1148669",
-    "Cyril Ramaphosa",
-    "سيريل رامافوزا"
-   ],
-   [
-    "Q1148669",
-    "Cyril Ramaphosa",
-    "سيريل رامافوزا"
-   ]
-  ],
-  "TM": [
-   [
-    "Q51874548",
-    "Serdar Berdimuhamedow",
-    "سردار بردي محمدوف"
-   ],
-   [
-    "Q51874548",
-    "Serdar Berdimuhamedow",
-    "سردار بردي محمدوف"
-   ]
-  ],
-  "UG": [
-   [
-    "Q57274",
-    "Yoweri Museveni",
-    "يوويري موسيفيني"
-   ],
-   [
-    "Q62481397",
-    "Nabbanja Robinah",
-    "روبينا نبانجا"
-   ]
-  ],
-  "NO": [
-   [
-    "Q165241",
-    "Haakon VIII of Norway",
-    "هوكون الثامن"
-   ],
-   [
-    "Q467948",
-    "Jonas Gahr Støre",
-    "يوناس غار ستوره"
-   ]
-  ],
-  "SX": [
-   [
-    "Q154952",
-    "William Alexander of the Netherlands",
-    "فيليم ألكسندر"
-   ],
-   [
-    "Q2298739",
-    "Eugene Holiday",
-    "يوجين هوليداي"
-   ]
-  ],
-  "GT": [
-   [
-    "Q107254030",
-    "Bernardo Arévalo de León",
-    "برناردو أريفالو"
-   ],
-   [
-    "Q107254030",
-    "Bernardo Arévalo de León",
-    "برناردو أريفالو"
-   ]
-  ],
-  "AT": [
-   [
-    "Q78869",
-    "Alexander Van der Bellen",
-    "ألكسندر فان دير بيلين"
-   ],
-   [
-    "Q64576653",
-    "Christian Stocker",
-    "كريستيان شتوكر"
-   ]
-  ],
-  "CV": [
-   [
-    "Q57649",
-    "José Maria Neves",
-    "خوسيه ماريا نيفيس"
-   ],
-   [
-    "Q139594211",
-    "Francisco Carvalho",
-    "فرانسيسكو كارفاليو"
-   ]
-  ],
   "TJ": [
    [
     "Q57366",
@@ -2103,23 +2048,16 @@
     "قاهر رسول زاده"
    ]
   ],
-  "LS": [
+  "CN": [
    [
-    "Q57537",
-    "Letsie III of Lesotho",
-    "ليتسي الثالث"
+    "Q4414390",
+    "Li Qiang",
+    "لي تشيانغ"
    ],
    [
-    "Q114588964",
-    "Sam Matekane",
-    "سام ماتيكين"
-   ]
-  ],
-  "SZ": [
-   [
-    "Q57340",
-    "Mswati III",
-    "مسواتي الثالث"
+    "Q15031",
+    "Xi Jinping",
+    "شي جين بينغ"
    ]
   ],
   "SG": [
@@ -2146,174 +2084,23 @@
     "ساندرا ماسون"
    ]
   ],
-  "DE": [
+  "CZ": [
    [
-    "Q76658",
-    "Frank-Walter Steinmeier",
-    "فرانك-فالتر شتاينماير"
+    "Q10819807",
+    "Andrej Babiš",
+    "أندريه بابيش"
    ],
    [
-    "Q566257",
-    "Friedrich Merz",
-    "فريدرش ميرتس"
+    "Q2080040",
+    "Petr Pavel",
+    "بيتر بيفل"
    ]
   ],
-  "MV": [
+  "GY": [
    [
-    "Q116293030",
-    "Mohamed Muizzu",
-    "محمد معز"
-   ],
-   [
-    "Q116293030",
-    "Mohamed Muizzu",
-    "محمد معز"
-   ]
-  ],
-  "UA": [
-   [
-    "Q124101558",
-    "Serhii Koretskyi",
-    "سيرغي كوريتسكي"
-   ],
-   [
-    "Q3874799",
-    "Volodymyr Zelenskyy",
-    "فولوديمير زيلينسكي"
-   ]
-  ],
-  "CI": [
-   [
-    "Q57413",
-    "Alassane Ouattara",
-    "الحسن واتارا"
-   ],
-   [
-    "Q3434569",
-    "Robert Beugré Mambé",
-    "روبرت بوجري مامبي"
-   ]
-  ],
-  "CL": [
-   [
-    "Q5937916",
-    "José Antonio Kast",
-    "خوسيه أنطونيو كاست"
-   ],
-   [
-    "Q5937916",
-    "José Antonio Kast",
-    "خوسيه أنطونيو كاست"
-   ]
-  ],
-  "AM": [
-   [
-    "Q7035479",
-    "Nikol Pashinyan",
-    "نيكول باشينيان"
-   ],
-   [
-    "Q3553274",
-    "Vahagn Khachatryan",
-    "فاهاجن خاتشاتوريان"
-   ]
-  ],
-  "AO": [
-   [
-    "Q28650390",
-    "João Lourenço",
-    "جواو لورنسو"
-   ],
-   [
-    "Q28650390",
-    "João Lourenço",
-    "جواو لورنسو"
-   ]
-  ],
-  "NR": [
-   [
-    "Q58096",
-    "David Adeang",
-    "ديفيد أدينغ"
-   ],
-   [
-    "Q58096",
-    "David Adeang",
-    "ديفيد أدينغ"
-   ]
-  ],
-  "JO": [
-   [
-    "Q97011032",
-    "Jafar Hassan",
-    "جعفر حسان"
-   ],
-   [
-    "Q57464",
-    "Abdullah II of Jordan",
-    "عبد الله الثاني بن الحسين"
-   ]
-  ],
-  "LK": [
-   [
-    "Q98298397",
-    "Harini Amarasuriya",
-    "هاريني أماراسوريا"
-   ],
-   [
-    "Q4777855",
-    "Anura Kurankan Dissanayake",
-    "أنورا كومارا ديساناياكي"
-   ]
-  ],
-  "ES": [
-   [
-    "Q6070218",
-    "Pedro Sánchez",
-    "بيدرو سانشيز"
-   ],
-   [
-    "Q191045",
-    "Felipe VI of Spain",
-    "فيليب السادس"
-   ]
-  ],
-  "TO": [
-   [
-    "Q208497",
-    "Tupou VI of Tonga",
-    "توبو السادس"
-   ],
-   [
-    "Q5437258",
-    "Fatafehi Fakafānua, 8th Lord Fakafānua",
-    "فاتافيهي فاكافانوا"
-   ]
-  ],
-  "PE": [
-   [
-    "Q235137",
-    "Keiko Fujimori",
-    "كيكو فوجيموري"
-   ]
-  ],
-  "SL": [
-   [
-    "Q283829",
-    "Julius Maada Bio",
-    "جوليوس مادا بيو"
-   ]
-  ],
-  "FR": [
-   [
-    "Q20089181",
-    "Sébastien Lecornu",
-    "سيباستيان لوكورنو"
-   ],
-   [
-    "Q3052772",
-    "Emmanuel Macron",
-    "إيمانويل ماكرون"
+    "Q64840184",
+    "Irfaan Ali",
+    "محمد عرفان علي"
    ]
   ],
   "IR": [
@@ -2328,83 +2115,23 @@
     "مجتبى الخامنئي"
    ]
   ],
-  "BT": [
+  "CM": [
    [
-    "Q57376",
-    "Jigme Khesar Namgyel Wangchuck",
-    "جيغمه خيسار نمجيل وانغشاك"
+    "Q57272",
+    "Paul Biya",
+    "بول بيا"
    ],
    [
-    "Q7849613",
-    "Tshering Tobgay",
-    "تشيرينج توبجاي"
+    "Q60441515",
+    "Joseph Ngute",
+    "جوزيف نغوت"
    ]
   ],
-  "MD": [
+  "SL": [
    [
-    "Q140480413",
-    "Vasile Tofan",
-    "فاسيلي توفان"
-   ],
-   [
-    "Q15071069",
-    "Maia Sandu",
-    "مايا ساندو"
-   ]
-  ],
-  "ET": [
-   [
-    "Q50365049",
-    "Abiy Ahmed",
-    "آبي أحمد علي"
-   ],
-   [
-    "Q124831090",
-    "Taye Atske Selassie",
-    "تايي أتسقي سيلاسي"
-   ]
-  ],
-  "CZ": [
-   [
-    "Q10819807",
-    "Andrej Babiš",
-    "أندريه بابيش"
-   ],
-   [
-    "Q2080040",
-    "Petr Pavel",
-    "بيتر بيفل"
-   ]
-  ],
-  "FK": [
-   [
-    "Q43274",
-    "Charles III",
-    "تشارلز الثالث"
-   ]
-  ],
-  "PT": [
-   [
-    "Q11764394",
-    "Luís Montenegro",
-    "لويس مونتينيغرو"
-   ],
-   [
-    "Q1580316",
-    "António José Seguro",
-    "أنطونيو خوسيه سيغورو"
-   ]
-  ],
-  "KW": [
-   [
-    "Q12219691",
-    "Sabah Al-Khalid Al-Sabah",
-    "صباح خالد الحمد الصباح"
-   ],
-   [
-    "Q12243161",
-    "Mishal Al-Ahmad Al-Jaber Al-Sabah",
-    "مشعل الأحمد الجابر الصباح"
+    "Q283829",
+    "Julius Maada Bio",
+    "جوليوس مادا بيو"
    ]
   ],
   "HN": [
@@ -2431,105 +2158,189 @@
     "نيكينيكي فوروبارافو"
    ]
   ],
-  "GQ": [
+  "PK": [
    [
-    "Q57385",
-    "Teodoro Obiang",
-    "تيودورو أوبيانغ"
-   ]
-  ],
-  "IS": [
-   [
-    "Q108856371",
-    "Kristrún Mjöll Frostadóttir",
-    "كريسترون فروستادوتير"
+    "Q2096387",
+    "Shehbaz Sharif",
+    "شهباز شريف"
    ],
    [
-    "Q24494577",
-    "Halla Tómasdóttir",
-    "هالا توماسدوتير"
+    "Q57373",
+    "Asif Ali Zardari",
+    "آصف علي زرداري"
    ]
   ],
-  "NA": [
+  "DE": [
    [
-    "Q527020",
-    "Netumbo Nandi-Ndaitwah",
-    "نتومبو ناندي ندايتواه"
+    "Q76658",
+    "Frank-Walter Steinmeier",
+    "فرانك-فالتر شتاينماير"
+   ],
+   [
+    "Q566257",
+    "Friedrich Merz",
+    "فريدرش ميرتس"
    ]
   ],
-  "BA": [
+  "EG": [
    [
-    "Q297825",
-    "Željko Komšić",
-    "جليكو كومشيتش"
+    "Q54901515",
+    "Mostafa Madbouly",
+    "مصطفى مدبولي"
    ],
    [
-    "Q13081568",
-    "Denis Bećirović",
-    "دينيس بيتشيروفيتش"
-   ],
-   [
-    "Q5528031",
-    "Željka Cvijanović",
-    "جليكا تسفيانوفتش"
-   ],
-   [
-    "Q387491",
-    "Borjana Krišto",
-    "بوريانا كريشتو"
+    "Q307871",
+    "Abdel Fattah el-Sisi",
+    "عبد الفتاح السيسي"
    ]
   ],
-  "SA": [
+  "NP": [
    [
-    "Q367825",
-    "Salman bin Abdulaziz Al Saud",
-    "سلمان بن عبد العزيز آل سعود"
+    "Q3183124",
+    "Ram Chandra Poudel",
+    "رام شاندرا بودل"
    ],
    [
-    "Q367825",
-    "Salman bin Abdulaziz Al Saud",
-    "سلمان بن عبد العزيز آل سعود"
+    "Q315500",
+    "Pushpa Kamal Dahal",
+    "بشبا كمال دهل"
    ]
   ],
-  "KI": [
+  "CL": [
    [
-    "Q23034482",
-    "Taneti Maamau",
-    "تانيتي مامو"
+    "Q5937916",
+    "José Antonio Kast",
+    "خوسيه أنطونيو كاست"
    ],
    [
-    "Q23034482",
-    "Taneti Maamau",
-    "تانيتي مامو"
+    "Q5937916",
+    "José Antonio Kast",
+    "خوسيه أنطونيو كاست"
    ]
   ],
-  "AD": [
+  "FR": [
    [
-    "Q21001195",
-    "Xavier Espot Zamora",
-    "كزافييه إسبوت زامورا"
+    "Q20089181",
+    "Sébastien Lecornu",
+    "سيباستيان لوكورنو"
    ],
    [
     "Q3052772",
     "Emmanuel Macron",
     "إيمانويل ماكرون"
-   ],
-   [
-    "Q93244592",
-    "Josep-Lluís Serrano Pentinat",
-    "جوزيب لويس سيرانو"
    ]
   ],
-  "AR": [
+  "AG": [
    [
-    "Q52395487",
-    "Javier Milei",
-    "خافيير ميلي"
+    "Q17177542",
+    "Gaston Browne",
+    "غاستون براون"
    ],
    [
-    "Q52395487",
-    "Javier Milei",
-    "خافيير ميلي"
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "BT": [
+   [
+    "Q57376",
+    "Jigme Khesar Namgyel Wangchuck",
+    "جيغمه خيسار نمجيل وانغشاك"
+   ],
+   [
+    "Q7849613",
+    "Tshering Tobgay",
+    "تشيرينج توبجاي"
+   ]
+  ],
+  "NR": [
+   [
+    "Q58096",
+    "David Adeang",
+    "ديفيد أدينغ"
+   ],
+   [
+    "Q58096",
+    "David Adeang",
+    "ديفيد أدينغ"
+   ]
+  ],
+  "AM": [
+   [
+    "Q7035479",
+    "Nikol Pashinyan",
+    "نيكول باشينيان"
+   ],
+   [
+    "Q3553274",
+    "Vahagn Khachatryan",
+    "فاهاجن خاتشاتوريان"
+   ]
+  ],
+  "ES": [
+   [
+    "Q6070218",
+    "Pedro Sánchez",
+    "بيدرو سانشيز"
+   ],
+   [
+    "Q191045",
+    "Felipe VI of Spain",
+    "فيليب السادس"
+   ]
+  ],
+  "NO": [
+   [
+    "Q165241",
+    "Haakon VIII of Norway",
+    "هوكون الثامن"
+   ],
+   [
+    "Q467948",
+    "Jonas Gahr Støre",
+    "يوناس غار ستوره"
+   ]
+  ],
+  "LU": [
+   [
+    "Q161319",
+    "Guillaume V, Grand Duke of Luxembourg",
+    "غليوم الخامس"
+   ],
+   [
+    "Q592101",
+    "Luc Frieden",
+    "لوك فريدن"
+   ]
+  ],
+  "KG": [
+   [
+    "Q23810819",
+    "Sooronbay Jeenbekov",
+    "سورونباي جينبيكوف"
+   ],
+   [
+    "Q101751482",
+    "Artyom Novikov",
+    "أرتيم نوفيكوف"
+   ],
+   [
+    "Q25597826",
+    "Sadyr Japarov",
+    "صدير جاباروف"
+   ],
+   [
+    "Q25597826",
+    "Sadyr Japarov",
+    "صدير جاباروف"
+   ]
+  ],
+  "BF": [
+   [
+    "Q114341246",
+    "Ibrahim Traoré",
+    "إبراهيم تراوري اليهودي"
    ]
   ],
   "SD": [
@@ -2544,16 +2355,23 @@
     "عبد الفتاح البرهان"
    ]
   ],
-  "BG": [
+  "TO": [
    [
-    "Q433338",
-    "Iliana Iotova",
-    "إليانا إيوتوفا"
+    "Q208497",
+    "Tupou VI of Tonga",
+    "توبو السادس"
    ],
    [
-    "Q26257557",
-    "Rumen Radev",
-    "رومن راديف"
+    "Q5437258",
+    "Fatafehi Fakafānua, 8th Lord Fakafānua",
+    "فاتافيهي فاكافانوا"
+   ]
+  ],
+  "PE": [
+   [
+    "Q235137",
+    "Keiko Fujimori",
+    "كيكو فوجيموري"
    ]
   ],
   "GE": [
@@ -2580,35 +2398,175 @@
     "إدغار لونغو"
    ]
   ],
-  "NG": [
+  "DK": [
    [
-    "Q3510872",
-    "Bola Tinubu",
-    "بولا تينوبو"
+    "Q1004037",
+    "Frederik X of Denmark",
+    "فريدريك العاشر"
    ],
    [
-    "Q3510872",
-    "Bola Tinubu",
-    "بولا تينوبو"
+    "Q5015",
+    "Mette Frederiksen",
+    "مته فريدريكسن"
    ]
   ],
-  "RS": [
+  "MT": [
    [
-    "Q42478807",
-    "Đuro Macut",
-    "جورو ماتسوت"
-   ]
-  ],
-  "EG": [
-   [
-    "Q307871",
-    "Abdel Fattah el-Sisi",
-    "عبد الفتاح السيسي"
+    "Q1647394",
+    "Myriam Spiteri Debono",
+    "ميريام سبيتيري ديبونو"
    ],
    [
-    "Q54901515",
-    "Mostafa Madbouly",
-    "مصطفى مدبولي"
+    "Q37860840",
+    "Robert Abela",
+    "روبرت أبيلا"
+   ]
+  ],
+  "KI": [
+   [
+    "Q23034482",
+    "Taneti Maamau",
+    "تانيتي مامو"
+   ],
+   [
+    "Q23034482",
+    "Taneti Maamau",
+    "تانيتي مامو"
+   ]
+  ],
+  "ET": [
+   [
+    "Q50365049",
+    "Abiy Ahmed",
+    "آبي أحمد علي"
+   ],
+   [
+    "Q124831090",
+    "Taye Atske Selassie",
+    "تايي أتسقي سيلاسي"
+   ]
+  ],
+  "PT": [
+   [
+    "Q11764394",
+    "Luís Montenegro",
+    "لويس مونتينيغرو"
+   ],
+   [
+    "Q1580316",
+    "António José Seguro",
+    "أنطونيو خوسيه سيغورو"
+   ]
+  ],
+  "KW": [
+   [
+    "Q12219691",
+    "Sabah Al-Khalid Al-Sabah",
+    "صباح خالد الحمد الصباح"
+   ],
+   [
+    "Q12243161",
+    "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+    "مشعل الأحمد الجابر الصباح"
+   ]
+  ],
+  "AD": [
+   [
+    "Q21001195",
+    "Xavier Espot Zamora",
+    "كزافييه إسبوت زامورا"
+   ],
+   [
+    "Q3052772",
+    "Emmanuel Macron",
+    "إيمانويل ماكرون"
+   ],
+   [
+    "Q93244592",
+    "Josep-Lluís Serrano Pentinat",
+    "جوزيب لويس سيرانو"
+   ]
+  ],
+  "LT": [
+   [
+    "Q9268379",
+    "Gitanas Nausėda",
+    "غيتاناس ناوسيدا"
+   ],
+   [
+    "Q1936326",
+    "Mindaugas Sinkevičius",
+    "ميندوغاس سينكيفيتشوس"
+   ]
+  ],
+  "TW": [
+   [
+    "Q3847080",
+    "Lai Ching-te",
+    "لاي تشينج تي"
+   ],
+   [
+    "Q5116472",
+    "Cho Jung-tai",
+    "شو جونغ تاي"
+   ]
+  ],
+  "BA": [
+   [
+    "Q5528031",
+    "Željka Cvijanović",
+    "جليكا تسفيانوفتش"
+   ],
+   [
+    "Q13081568",
+    "Denis Bećirović",
+    "دينيس بيتشيروفيتش"
+   ],
+   [
+    "Q297825",
+    "Željko Komšić",
+    "جليكو كومشيتش"
+   ],
+   [
+    "Q387491",
+    "Borjana Krišto",
+    "بوريانا كريشتو"
+   ]
+  ],
+  "CI": [
+   [
+    "Q57413",
+    "Alassane Ouattara",
+    "الحسن واتارا"
+   ],
+   [
+    "Q3434569",
+    "Robert Beugré Mambé",
+    "روبرت بوجري مامبي"
+   ]
+  ],
+  "KR": [
+   [
+    "Q12612463",
+    "Lee Jae Myung",
+    "لي جاي ميونغ"
+   ],
+   [
+    "Q55082182",
+    "Han Seong-sook",
+    "هان سيونغ سوك"
+   ]
+  ],
+  "AR": [
+   [
+    "Q52395487",
+    "Javier Milei",
+    "خافيير ميلي"
+   ],
+   [
+    "Q52395487",
+    "Javier Milei",
+    "خافيير ميلي"
    ]
   ],
   "ME": [
@@ -2623,69 +2581,241 @@
     "ياكوف ميلاتوفيتش"
    ]
   ],
-  "KG": [
+  "EC": [
    [
-    "Q101751482",
-    "Artyom Novikov",
-    "أرتيم نوفيكوف"
+    "Q112075625",
+    "Daniel Noboa",
+    "دانيال نوبوا"
    ],
    [
-    "Q23810819",
-    "Sooronbay Jeenbekov",
-    "سورونباي جينبيكوف"
-   ],
-   [
-    "Q25597826",
-    "Sadyr Japarov",
-    "صدير جاباروف"
-   ],
-   [
-    "Q25597826",
-    "Sadyr Japarov",
-    "صدير جاباروف"
+    "Q112075625",
+    "Daniel Noboa",
+    "دانيال نوبوا"
    ]
   ],
-  "LA": [
+  "SO": [
    [
-    "Q58323",
-    "Thongloun Sisoulith",
-    "ثونجلون سيسوليث"
-   ]
-  ],
-  "DK": [
-   [
-    "Q1004037",
-    "Frederik X of Denmark",
-    "فريدريك العاشر"
+    "Q112598575",
+    "Hamza Abdi Barre",
+    "حمزة عبدي بري"
    ],
    [
-    "Q5015",
-    "Mette Frederiksen",
-    "مته فريدريكسن"
+    "Q319153",
+    "Hassan Sheikh Mohamud",
+    "حسن شيخ محمود"
    ]
   ],
-  "PA": [
+  "NG": [
    [
-    "Q108454869",
-    "José Raúl Mulino",
-    "خوسيه راؤول مولينو"
+    "Q3510872",
+    "Bola Tinubu",
+    "بولا تينوبو"
    ],
    [
-    "Q108454869",
-    "José Raúl Mulino",
-    "خوسيه راؤول مولينو"
+    "Q3510872",
+    "Bola Tinubu",
+    "بولا تينوبو"
    ]
   ],
-  "TN": [
+  "GM": [
    [
-    "Q108892374",
-    "Sarra Zaafrani",
-    "سارة الزعفراني"
+    "Q27917049",
+    "Adama Barrow",
+    "آداما بارو"
    ],
    [
-    "Q16120878",
-    "Kais Saied",
-    "قيس سعيّد"
+    "Q27917049",
+    "Adama Barrow",
+    "آداما بارو"
+   ]
+  ],
+  "MW": [
+   [
+    "Q7176020",
+    "Peter Mutharika",
+    "بيتر موثاريكا"
+   ],
+   [
+    "Q16202782",
+    "Lazarus Chakwera",
+    "لازاروس مكارثي تشاكويرا"
+   ]
+  ],
+  "BG": [
+   [
+    "Q26257557",
+    "Rumen Radev",
+    "رومن راديف"
+   ],
+   [
+    "Q433338",
+    "Iliana Iotova",
+    "إليانا إيوتوفا"
+   ]
+  ],
+  "HU": [
+   [
+    "Q788903",
+    "András Baka",
+    "أندراس باكا"
+   ]
+  ],
+  "PH": [
+   [
+    "Q983324",
+    "Bongbong Marcos",
+    "بونغ بونغ ماركوس"
+   ],
+   [
+    "Q983324",
+    "Bongbong Marcos",
+    "بونغ بونغ ماركوس"
+   ]
+  ],
+  "SC": [
+   [
+    "Q16190544",
+    "Patrick Herminie",
+    "باتريك هيرميني"
+   ],
+   [
+    "Q16190544",
+    "Patrick Herminie",
+    "باتريك هيرميني"
+   ]
+  ],
+  "TD": [
+   [
+    "Q16206405",
+    "Mahamat Déby",
+    "محمد ديبي إتنو"
+   ],
+   [
+    "Q57350",
+    "Idriss Déby",
+    "إدريس ديبي"
+   ],
+   [
+    "Q4710950",
+    "Albert Pahimi Padacké",
+    "ألبرت باهيمي باداكي"
+   ]
+  ],
+  "AO": [
+   [
+    "Q28650390",
+    "João Lourenço",
+    "جواو لورنسو"
+   ],
+   [
+    "Q28650390",
+    "João Lourenço",
+    "جواو لورنسو"
+   ]
+  ],
+  "RS": [
+   [
+    "Q42478807",
+    "Đuro Macut",
+    "جورو ماتسوت"
+   ]
+  ],
+  "PL": [
+   [
+    "Q17704749",
+    "Karol Nawrocki",
+    "كارول ناوروتسكي"
+   ],
+   [
+    "Q946",
+    "Donald Tusk",
+    "دونالد توسك"
+   ]
+  ],
+  "SV": [
+   [
+    "Q17712353",
+    "Nayib Bukele",
+    "نجيب بقيلة"
+   ],
+   [
+    "Q17712353",
+    "Nayib Bukele",
+    "نجيب بقيلة"
+   ]
+  ],
+  "SA": [
+   [
+    "Q367825",
+    "Salman bin Abdulaziz Al Saud",
+    "سلمان بن عبد العزيز آل سعود"
+   ],
+   [
+    "Q367825",
+    "Salman bin Abdulaziz Al Saud",
+    "سلمان بن عبد العزيز آل سعود"
+   ]
+  ],
+  "ST": [
+   [
+    "Q27982047",
+    "Carlos Vila Nova",
+    "كارلوس فيلا نوفا"
+   ],
+   [
+    "Q131749390",
+    "Américo Ramos",
+    "أمريكو راموس"
+   ]
+  ],
+  "CD": [
+   [
+    "Q29032770",
+    "Félix Tshisekedi",
+    "فليكس تشيسكيدى"
+   ]
+  ],
+  "GN": [
+   [
+    "Q108418519",
+    "Mamadi Doumbouya",
+    "مامادي دومبوي"
+   ],
+   [
+    "Q22209348",
+    "Bah Oury",
+    "باه أوري"
+   ]
+  ],
+  "IQ": [
+   [
+    "Q115579547",
+    "Nizar Amidi",
+    "نزار آميدي"
+   ],
+   [
+    "Q3700793",
+    "Muhammad Shia' al-Sudani",
+    "محمد شياع السوداني"
+   ]
+  ],
+  "VI": [
+   [
+    "Q59302363",
+    "Albert Bryan Jr.",
+    "ألبرت بريان"
+   ]
+  ],
+  "AT": [
+   [
+    "Q64576653",
+    "Christian Stocker",
+    "كريستيان شتوكر"
+   ],
+   [
+    "Q78869",
+    "Alexander Van der Bellen",
+    "ألكسندر فان دير بيلين"
    ]
   ],
   "LR": [
@@ -2710,137 +2840,6 @@
     "Q133540883",
     "Sifi Ghrieb",
     "سيفي غريب"
-   ]
-  ],
-  "SO": [
-   [
-    "Q319153",
-    "Hassan Sheikh Mohamud",
-    "حسن شيخ محمود"
-   ],
-   [
-    "Q112598575",
-    "Hamza Abdi Barre",
-    "حمزة عبدي بري"
-   ]
-  ],
-  "NP": [
-   [
-    "Q3183124",
-    "Ram Chandra Poudel",
-    "رام شاندرا بودل"
-   ],
-   [
-    "Q315500",
-    "Pushpa Kamal Dahal",
-    "بشبا كمال دهل"
-   ]
-  ],
-  "MT": [
-   [
-    "Q1647394",
-    "Myriam Spiteri Debono",
-    "ميريام سبيتيري ديبونو"
-   ],
-   [
-    "Q37860840",
-    "Robert Abela",
-    "روبرت أبيلا"
-   ]
-  ],
-  "LV": [
-   [
-    "Q3047551",
-    "Edgars Rinkēvičs",
-    "إدغار رينكيفيتش"
-   ],
-   [
-    "Q115604300",
-    "Andris Kulbergs",
-    "أندريس كولبيرغس"
-   ]
-  ],
-  "CF": [
-   [
-    "Q57758",
-    "Faustin-Archange Touadéra",
-    "فوستان آرشانج تواديرا"
-   ]
-  ],
-  "KR": [
-   [
-    "Q12612463",
-    "Lee Jae Myung",
-    "لي جاي ميونغ"
-   ],
-   [
-    "Q55082182",
-    "Han Seong-sook",
-    "هان سيونغ سوك"
-   ]
-  ],
-  "HU": [
-   [
-    "Q788903",
-    "András Baka",
-    "أندراس باكا"
-   ]
-  ],
-  "PH": [
-   [
-    "Q983324",
-    "Bongbong Marcos",
-    "بونغ بونغ ماركوس"
-   ],
-   [
-    "Q983324",
-    "Bongbong Marcos",
-    "بونغ بونغ ماركوس"
-   ]
-  ],
-  "VA": [
-   [
-    "Q6109517",
-    "Leo XIV",
-    "لاون الرابع عشر"
-   ]
-  ],
-  "IT": [
-   [
-    "Q3956186",
-    "Sergio Mattarella",
-    "سيرجيو ماتاريلا"
-   ]
-  ],
-  "VI": [
-   [
-    "Q59302363",
-    "Albert Bryan Jr.",
-    "ألبرت بريان"
-   ]
-  ],
-  "LT": [
-   [
-    "Q9268379",
-    "Gitanas Nausėda",
-    "غيتاناس ناوسيدا"
-   ],
-   [
-    "Q1936326",
-    "Mindaugas Sinkevičius",
-    "ميندوغاس سينكيفيتشوس"
-   ]
-  ],
-  "MW": [
-   [
-    "Q7176020",
-    "Peter Mutharika",
-    "بيتر موثاريكا"
-   ],
-   [
-    "Q16202782",
-    "Lazarus Chakwera",
-    "لازاروس مكارثي تشاكويرا"
    ]
   ],
   "RO": [
@@ -2886,88 +2885,40 @@
     "محمد حسن آخند"
    ]
   ],
-  "EC": [
+  "LB": [
    [
-    "Q112075625",
-    "Daniel Noboa",
-    "دانيال نوبوا"
+    "Q29033962",
+    "Joseph Aoun",
+    "جوزاف عون"
    ],
    [
-    "Q112075625",
-    "Daniel Noboa",
-    "دانيال نوبوا"
+    "Q638463",
+    "Nawaf Salam",
+    "نواف سلام"
    ]
   ],
-  "BW": [
+  "PA": [
    [
-    "Q18618881",
-    "Duma Boko",
-    "دوكا بوكو"
+    "Q108454869",
+    "José Raúl Mulino",
+    "خوسيه راؤول مولينو"
+   ],
+   [
+    "Q108454869",
+    "José Raúl Mulino",
+    "خوسيه راؤول مولينو"
    ]
   ],
-  "SN": [
+  "TN": [
    [
-    "Q124382437",
-    "Bassirou Diomaye Faye",
-    "بشير جمعة فاي"
+    "Q108892374",
+    "Sarra Zaafrani",
+    "سارة الزعفراني"
    ],
    [
-    "Q124382437",
-    "Bassirou Diomaye Faye",
-    "بشير جمعة فاي"
-   ]
-  ],
-  "SC": [
-   [
-    "Q16190544",
-    "Patrick Herminie",
-    "باتريك هيرميني"
-   ],
-   [
-    "Q16190544",
-    "Patrick Herminie",
-    "باتريك هيرميني"
-   ]
-  ],
-  "TD": [
-   [
-    "Q16206405",
-    "Mahamat Déby",
-    "محمد ديبي إتنو"
-   ],
-   [
-    "Q57350",
-    "Idriss Déby",
-    "إدريس ديبي"
-   ],
-   [
-    "Q4710950",
-    "Albert Pahimi Padacké",
-    "ألبرت باهيمي باداكي"
-   ]
-  ],
-  "CR": [
-   [
-    "Q114705150",
-    "Laura Fernández Delgado",
-    "لورا فرنانديز ديلغادو"
-   ],
-   [
-    "Q114705150",
-    "Laura Fernández Delgado",
-    "لورا فرنانديز ديلغادو"
-   ]
-  ],
-  "TW": [
-   [
-    "Q3847080",
-    "Lai Ching-te",
-    "لاي تشينج تي"
-   ],
-   [
-    "Q5116472",
-    "Cho Jung-tai",
-    "شو جونغ تاي"
+    "Q16120878",
+    "Kais Saied",
+    "قيس سعيّد"
    ]
   ],
   "DO": [
@@ -2994,250 +2945,11 @@
     "روبرت فيكو"
    ]
   ],
-  "VE": [
-   [
-    "Q15081116",
-    "Delcy Rodriguez",
-    "دلسي رودريغيز"
-   ]
-  ],
-  "PL": [
-   [
-    "Q17704749",
-    "Karol Nawrocki",
-    "كارول ناوروتسكي"
-   ],
-   [
-    "Q946",
-    "Donald Tusk",
-    "دونالد توسك"
-   ]
-  ],
-  "SV": [
-   [
-    "Q17712353",
-    "Nayib Bukele",
-    "نجيب بقيلة"
-   ],
-   [
-    "Q17712353",
-    "Nayib Bukele",
-    "نجيب بقيلة"
-   ]
-  ],
-  "MN": [
-   [
-    "Q110962738",
-    "Uchral Nyam-Osor",
-    "نيام أوسورين أوتشرال"
-   ],
-   [
-    "Q27058418",
-    "Khurelsukh Ukhnaa",
-    "أوخنانغين خورلسوخ"
-   ]
-  ],
-  "BO": [
-   [
-    "Q110520817",
-    "Rodrigo Paz",
-    "رودريغو باز بيريرا"
-   ],
-   [
-    "Q110520817",
-    "Rodrigo Paz",
-    "رودريغو باز بيريرا"
-   ]
-  ],
-  "RW": [
-   [
-    "Q1231345",
-    "Paul Kagame",
-    "بول كاغامه"
-   ]
-  ],
-  "BI": [
-   [
-    "Q27329764",
-    "Évariste Ndayishimiye",
-    "إيفاريست ندايشيميي"
-   ],
-   [
-    "Q107136851",
-    "Gervais Ndirakobuca",
-    "جيرفيه نديراكوبوكا"
-   ]
-  ],
-  "BJ": [
-   [
-    "Q24951128",
-    "Romuald Wadagni",
-    "روموالد واداني"
-   ],
-   [
-    "Q16669148",
-    "Patrice Talon",
-    "باتريس تالون"
-   ],
-   [
-    "Q3241966",
-    "Lionel Zinsou",
-    "ليونيل زينسو"
-   ]
-  ],
-  "PW": [
-   [
-    "Q26703072",
-    "Surangel Whipps Jr.",
-    "سورانجل ويبس جونيور"
-   ],
-   [
-    "Q26703072",
-    "Surangel Whipps Jr.",
-    "سورانجل ويبس جونيور"
-   ]
-  ],
-  "UY": [
-   [
-    "Q19946921",
-    "Yamandú Orsi",
-    "ياماندو أورسي"
-   ],
-   [
-    "Q19946921",
-    "Yamandú Orsi",
-    "ياماندو أورسي"
-   ]
-  ],
-  "MH": [
-   [
-    "Q20090884",
-    "Hilda Heine",
-    "هيلدا هاين"
-   ],
-   [
-    "Q20090884",
-    "Hilda Heine",
-    "هيلدا هاين"
-   ]
-  ],
-  "GY": [
-   [
-    "Q64840184",
-    "Irfaan Ali",
-    "محمد عرفان علي"
-   ]
-  ],
-  "ST": [
-   [
-    "Q27982047",
-    "Carlos Vila Nova",
-    "كارلوس فيلا نوفا"
-   ],
-   [
-    "Q131749390",
-    "Américo Ramos",
-    "أمريكو راموس"
-   ]
-  ],
-  "CD": [
-   [
-    "Q29032770",
-    "Félix Tshisekedi",
-    "فليكس تشيسكيدى"
-   ]
-  ],
-  "HT": [
-   [
-    "Q124846311",
-    "Transitional Presidential Council",
-    "المجلس الرئاسي الانتقالي"
-   ]
-  ],
-  "GA": [
-   [
-    "Q122067521",
-    "Brice Clotaire Oligui Nguema",
-    "بريس أوليغي"
-   ],
-   [
-    "Q57856",
-    "Raymond Ndong Sima",
-    "ريموند ندونغ سيما"
-   ]
-  ],
-  "MG": [
-   [
-    "Q136500275",
-    "Michael Randrianirina",
-    "مايكل راندريانيرينا"
-   ],
-   [
-    "Q138678989",
-    "Mamitiana Rajaonarison",
-    "ماميتيانا راجاوناريسون"
-   ]
-  ],
-  "CO": [
-   [
-    "Q137204778",
-    "Abelardo de la Espriella",
-    "أبيلاردو دي لا إسبريلا"
-   ],
-   [
-    "Q137204778",
-    "Abelardo de la Espriella",
-    "أبيلاردو دي لا إسبريلا"
-   ]
-  ],
-  "FO": [
-   [
-    "Q1004037",
-    "Frederik X of Denmark",
-    "فريدريك العاشر"
-   ]
-  ],
-  "GM": [
-   [
-    "Q27917049",
-    "Adama Barrow",
-    "آداما بارو"
-   ],
-   [
-    "Q27917049",
-    "Adama Barrow",
-    "آداما بارو"
-   ]
-  ],
   "SY": [
    [
     "Q7934206",
     "Ahmed al-Sharaa",
     "أحمد الشرع"
-   ]
-  ],
-  "GN": [
-   [
-    "Q108418519",
-    "Mamadi Doumbouya",
-    "مامادي دومبوي"
-   ],
-   [
-    "Q22209348",
-    "Bah Oury",
-    "باه أوري"
-   ]
-  ],
-  "IQ": [
-   [
-    "Q115579547",
-    "Nizar Amidi",
-    "نزار آميدي"
-   ],
-   [
-    "Q3700793",
-    "Muhammad Shia' al-Sudani",
-    "محمد شياع السوداني"
    ]
   ],
   "BD": [
@@ -3264,16 +2976,124 @@
     "علي الأمين زين"
    ]
   ],
-  "LB": [
+  "LV": [
    [
-    "Q29033962",
-    "Joseph Aoun",
-    "جوزاف عون"
+    "Q115604300",
+    "Andris Kulbergs",
+    "أندريس كولبيرغس"
    ],
    [
-    "Q638463",
-    "Nawaf Salam",
-    "نواف سلام"
+    "Q3047551",
+    "Edgars Rinkēvičs",
+    "إدغار رينكيفيتش"
+   ]
+  ],
+  "SN": [
+   [
+    "Q124382437",
+    "Bassirou Diomaye Faye",
+    "بشير جمعة فاي"
+   ],
+   [
+    "Q124382437",
+    "Bassirou Diomaye Faye",
+    "بشير جمعة فاي"
+   ]
+  ],
+  "BI": [
+   [
+    "Q27329764",
+    "Évariste Ndayishimiye",
+    "إيفاريست ندايشيميي"
+   ],
+   [
+    "Q107136851",
+    "Gervais Ndirakobuca",
+    "جيرفيه نديراكوبوكا"
+   ]
+  ],
+  "GA": [
+   [
+    "Q122067521",
+    "Brice Clotaire Oligui Nguema",
+    "بريس أوليغي"
+   ],
+   [
+    "Q57856",
+    "Raymond Ndong Sima",
+    "ريموند ندونغ سيما"
+   ]
+  ],
+  "LS": [
+   [
+    "Q114588964",
+    "Sam Matekane",
+    "سام ماتيكين"
+   ],
+   [
+    "Q57537",
+    "Letsie III of Lesotho",
+    "ليتسي الثالث"
+   ]
+  ],
+  "CR": [
+   [
+    "Q114705150",
+    "Laura Fernández Delgado",
+    "لورا فرنانديز ديلغادو"
+   ],
+   [
+    "Q114705150",
+    "Laura Fernández Delgado",
+    "لورا فرنانديز ديلغادو"
+   ]
+  ],
+  "KZ": [
+   [
+    "Q124436646",
+    "Olzhas Bektenov",
+    "أولياس بيكتينوف"
+   ],
+   [
+    "Q200881",
+    "Kassym-Jomart Tokayev",
+    "قاسم جومارت توكاييف"
+   ]
+  ],
+  "LI": [
+   [
+    "Q129676165",
+    "Brigitte Haas",
+    "بريجيت هاس"
+   ],
+   [
+    "Q57454",
+    "Hans-Adam II, Prince of Liechtenstein",
+    "هانز آدم الثاني"
+   ]
+  ],
+  "MN": [
+   [
+    "Q110962738",
+    "Uchral Nyam-Osor",
+    "نيام أوسورين أوتشرال"
+   ],
+   [
+    "Q27058418",
+    "Khurelsukh Ukhnaa",
+    "أوخنانغين خورلسوخ"
+   ]
+  ],
+  "BO": [
+   [
+    "Q110520817",
+    "Rodrigo Paz",
+    "رودريغو باز بيريرا"
+   ],
+   [
+    "Q110520817",
+    "Rodrigo Paz",
+    "رودريغو باز بيريرا"
    ]
   ],
   "MZ": [
@@ -3300,49 +3120,100 @@
     "عبد الحميد الدبيبة"
    ]
   ],
-  "ML": [
+  "MG": [
    [
-    "Q98497406",
-    "Assimi Goïta",
-    "أسيمي غويتا"
-   ]
-  ],
-  "BF": [
-   [
-    "Q114341246",
-    "Ibrahim Traoré",
-    "إبراهيم تراوري اليهودي"
-   ]
-  ],
-  "MO": [
-   [
-    "Q3048127",
-    "Edmund Ho",
-    "إدموند هو"
+    "Q136500275",
+    "Michael Randrianirina",
+    "مايكل راندريانيرينا"
    ],
    [
-    "Q9346254",
-    "Ho Iat Seng",
-    "هو يات سينغ"
+    "Q138678989",
+    "Mamitiana Rajaonarison",
+    "ماميتيانا راجاوناريسون"
+   ]
+  ],
+  "CO": [
+   [
+    "Q137204778",
+    "Abelardo de la Espriella",
+    "أبيلاردو دي لا إسبريلا"
    ],
    [
-    "Q7407632",
-    "Sam Hou Fai",
-    "سام هو فاي"
+    "Q137204778",
+    "Abelardo de la Espriella",
+    "أبيلاردو دي لا إسبريلا"
    ]
   ],
-  "HK": [
+  "BW": [
    [
-    "Q9051824",
-    "John Lee",
-    "جون لي"
+    "Q18618881",
+    "Duma Boko",
+    "دوكا بوكو"
    ]
   ],
-  "CU": [
+  "CV": [
    [
-    "Q79358625",
-    "Manuel Marrero Cruz",
-    "مانويل ماريرو كروز"
+    "Q139594211",
+    "Francisco Carvalho",
+    "فرانسيسكو كارفاليو"
+   ],
+   [
+    "Q57649",
+    "José Maria Neves",
+    "خوسيه ماريا نيفيس"
+   ]
+  ],
+  "UY": [
+   [
+    "Q19946921",
+    "Yamandú Orsi",
+    "ياماندو أورسي"
+   ],
+   [
+    "Q19946921",
+    "Yamandú Orsi",
+    "ياماندو أورسي"
+   ]
+  ],
+  "MH": [
+   [
+    "Q20090884",
+    "Hilda Heine",
+    "هيلدا هاين"
+   ],
+   [
+    "Q20090884",
+    "Hilda Heine",
+    "هيلدا هاين"
+   ]
+  ],
+  "BJ": [
+   [
+    "Q24951128",
+    "Romuald Wadagni",
+    "روموالد واداني"
+   ],
+   [
+    "Q3241966",
+    "Lionel Zinsou",
+    "ليونيل زينسو"
+   ],
+   [
+    "Q16669148",
+    "Patrice Talon",
+    "باتريس تالون"
+   ]
+  ],
+  "PW": [
+   [
+    "Q26703072",
+    "Surangel Whipps Jr.",
+    "سورانجل ويبس جونيور"
+   ],
+   [
+    "Q26703072",
+    "Surangel Whipps Jr.",
+    "سورانجل ويبس جونيور"
    ]
   ],
   "GS": [
@@ -3357,6 +3228,135 @@
     "Q3401447",
     "Pravind Jugnauth",
     "برافيند جوكناوت"
+   ]
+  ],
+  "MO": [
+   [
+    "Q7407632",
+    "Sam Hou Fai",
+    "سام هو فاي"
+   ],
+   [
+    "Q3048127",
+    "Edmund Ho",
+    "إدموند هو"
+   ],
+   [
+    "Q9346254",
+    "Ho Iat Seng",
+    "هو يات سينغ"
+   ]
+  ],
+  "CU": [
+   [
+    "Q79358625",
+    "Manuel Marrero Cruz",
+    "مانويل ماريرو كروز"
+   ]
+  ],
+  "HK": [
+   [
+    "Q9051824",
+    "John Lee",
+    "جون لي"
+   ]
+  ],
+  "GD": [
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "JE": [
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "KY": [
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "CK": [
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "CC": [
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "TK": [
+   [
+    "Q43274",
+    "Charles III",
+    "تشارلز الثالث"
+   ]
+  ],
+  "CG": [
+   [
+    "Q57418",
+    "Denis Sassou-Nguesso",
+    "ديني ساسو نغيسو"
+   ]
+  ],
+  "CW": [
+   [
+    "Q154952",
+    "William Alexander of the Netherlands",
+    "فيليم ألكسندر"
+   ]
+  ],
+  "NA": [
+   [
+    "Q527020",
+    "Netumbo Nandi-Ndaitwah",
+    "نتومبو ناندي ندايتواه"
+   ]
+  ],
+  "RW": [
+   [
+    "Q1231345",
+    "Paul Kagame",
+    "بول كاغامه"
+   ]
+  ],
+  "IT": [
+   [
+    "Q3956186",
+    "Sergio Mattarella",
+    "سيرجيو ماتاريلا"
+   ]
+  ],
+  "VA": [
+   [
+    "Q6109517",
+    "Leo XIV",
+    "لاون الرابع عشر"
+   ]
+  ],
+  "VE": [
+   [
+    "Q15081116",
+    "Delcy Rodriguez",
+    "دلسي رودريغيز"
+   ]
+  ],
+  "ML": [
+   [
+    "Q98497406",
+    "Assimi Goïta",
+    "أسيمي غويتا"
    ]
   ]
  },
@@ -31855,6 +31855,38 @@
   "Kazembe Kazembe": {
    "ar": null,
    "checked": "2026-12-27"
+  },
+  "Célestin Simporé": {
+   "ar": null,
+   "checked": "2026-12-27"
+  },
+  "Brigitte Onkanowa": {
+   "ar": null,
+   "checked": "2026-12-27"
+  },
+  "Hugh Todd": {
+   "ar": null,
+   "checked": "2026-12-27"
+  },
+  "Anita Orbán": {
+   "ar": null,
+   "checked": "2026-12-27"
+  },
+  "Gábor Pósfai": {
+   "ar": null,
+   "checked": "2026-12-27"
+  },
+  "Isaac Herzog": {
+   "ar": "إسحاق هرتسوغ",
+   "checked": "2026-12-27"
+  },
+  "Ervin Ibrahimović": {
+   "ar": null,
+   "checked": "2026-12-27"
+  },
+  "Denis Moncada": {
+   "ar": null,
+   "checked": "2026-12-27"
   }
  },
  "CU|Miguel Diaz-Canel Bermudez": {
@@ -32383,6 +32415,11 @@
   "ar": "أيمن السياري"
  },
  "VN|Pham Duc An": {
+  "checked": "2026-12-27",
+  "qid": null,
+  "ar": null
+ },
+ "ST|Gareth Haddad do Espirito Santo Guadalupe": {
   "checked": "2026-12-27",
   "qid": null,
   "ar": null
