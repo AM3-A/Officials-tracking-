@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Government officials directory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#17211e;--soft:#56635f;--line:#dbe2df;--bg:#fff;--band:#f1f5f3;--green:#0b5d4e;--red:#a32a1e;--redbg:#fbe9e6;--amber:#7a5200;--amberbg:#fdf2d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:36px 0 20px}
+h1{font-size:28px;line-height:1.2;font-weight:600;margin:0 0 6px}
+#fresh{color:var(--soft);margin:0}
+.bar{position:sticky;top:0;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);z-index:2}
+#q{width:100%;font:inherit;font-size:19px;padding:13px 16px;border:2px solid var(--green);border-radius:8px;background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid #6fc3b1;outline-offset:2px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.tools button,.tools a,.tools select,#more{font:inherit;font-size:15px;min-height:40px;padding:6px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.tools select{max-width:150px}
+.tools [aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.tools .xl{margin-inline-start:auto;border-color:var(--green);color:var(--green);font-weight:500}
+#count{color:var(--soft);margin:16px 0 0;font-size:15px}
+section{margin:18px 0 30px}
+.ch{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;background:var(--band);padding:10px 14px;border-radius:8px}
+.ch h2{font-size:19px;font-weight:600;margin:0}
+.ch .ar{font-size:18px;color:var(--soft)}
+.ch .src{margin-inline-start:auto;font-size:14px;color:var(--soft)}
+.ch a{color:var(--green)}
+.old{color:var(--red);background:var(--redbg);border-radius:5px;padding:2px 8px;font-weight:500}
+.sub{font-weight:600;margin:14px 14px 2px;font-size:15px}
+.row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr) 74px;gap:4px 18px;padding:10px 14px;border-bottom:1px solid var(--line);align-items:baseline}
+.post{color:var(--soft);font-size:15px}
+.en{font-weight:600}
+.nm{font-size:18px;font-weight:500;text-align:right}
+.auto{color:var(--soft);font-weight:400}
+.auto::before{content:"~ ";color:var(--amber)}
+.tag{font-size:13px;font-weight:500;color:var(--amber);background:var(--amberbg);border-radius:5px;padding:1px 7px;margin-inline-start:6px}
+.none{color:var(--amber)}
+.info{grid-column:2/-1;font-size:14px;color:var(--soft)}.row .info a{font-size:14px}
+.info b{font-weight:500;color:var(--green)}.info .warn{color:var(--amber)}
+.ok{color:var(--green);font-size:14px;margin-inline-start:6px;cursor:help}
+.gov{background:var(--amberbg);color:var(--amber);border-radius:8px;padding:8px 14px;margin:8px 0 4px;font-size:15px}
+.row a{color:var(--green);font-size:15px;text-align:right}
+#more{margin:0 auto 30px;display:block}
+.log .row{grid-template-columns:110px minmax(0,1.3fr) 110px minmax(0,1.4fr)}
+.note{color:var(--soft);font-size:14px;border-top:1px solid var(--line);padding:18px 0 40px;max-width:75ch}
+.empty{padding:40px 0;color:var(--soft)}
+[hidden]{display:none!important}
+@media(max-width:720px){header{padding:22px 0 12px}h1{font-size:23px}.bar{position:static}
+.row,.log .row{grid-template-columns:minmax(0,1fr) auto}.post{grid-column:1/-1}.row a{grid-column:2;text-align:right}.row .en{grid-column:1}.nm{grid-column:2}.row a{grid-column:1/-1;text-align:left}.row .info{grid-column:1/-1}.ch .src{margin-inline-start:0;width:100%}.log .row>*{grid-column:1/-1}.tools .xl{margin-inline-start:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Government officials directory</h1><p id="fresh">Loading…</p></header>
+<div class="bar">
+  <input id="q" type="search" autocomplete="off" aria-label="Search by country, post or name, in English or Arabic" placeholder="Try: Gambia finance · وزير المالية غامبيا">
+  <div class="tools">
+    <button data-f="all" aria-pressed="true">All posts</button>
+    <button data-f="head" aria-pressed="false">Heads</button>
+    <button data-f="minister" aria-pressed="false">Ministers</button>
+    <button data-f="bank" aria-pressed="false">Central banks</button>
+    <button data-f="diplomat" aria-pressed="false">Ambassadors</button>
+    <button data-f="new" aria-pressed="false">Newer than CIA</button>
+    <select id="c" aria-label="Country"><option value="">All countries</option></select>
+    <button id="log" aria-pressed="false">Changes</button>
+    <a class="xl" href="data/officials.xlsx" download>Download Excel</a>
+  </div>
+</div>
+<main>
+  <p id="count" role="status"></p>
+  <div id="list"></div>
+  <button id="more" hidden>Show more countries</button>
+</main>
+<p class="note">Source: <a href="https://www.cia.gov/resources/world-leaders/">CIA World Leaders</a>. Newer names come from Wikipedia’s lists of current leaders and ministers (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a>), the World Bank’s list of governors and Wikidata. They replace a CIA name only when the person took office after the CIA’s update, or a later official list names them. ✓ means a second source has the same person. Posts without a ✓ or a note come from the CIA alone: if the date is red, the CIA has not updated that country for over six months, so verify first. Arabic names marked ~ are spelled automatically; the others come from Wikidata or your own corrections. The CIA does not list the United States or Palestine, so those two show leaders and main ministers only. This directory is not affiliated with the CIA.</p>
+</div>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const norm=s=>s.normalize("NFKD").replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g,"").toLowerCase()
+  .replace(/[أإآٱ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/['’`]/g,"").replace(/[^a-z0-9\u0621-\u064a]+/g," ").trim();
+const words=s=>norm(s).split(" ").filter(Boolean),bare=w=>w.length>4&&w.startsWith("ال")?w.slice(2):w;
+// Arabic post words -> the English words used by the source
+const PHRASES=[["رئيس الوزراء","prime minister"],["رئيس مجلس الوزراء","prime minister"],["رئيس الحكومه","prime minister"],["البنك المركزي","bank"],["الامم المتحده","un"],["نائب الرئيس","vice president"],["نائب رئيس","deputy"],["ولي العهد","crown prince"]].map(([a,b])=>[norm(a),b]);
+const TERMS={"وزير":"minister","وزيره":"minister","وزاره":"minister","رئيس":"president","ملك":"king","سلطان":"sultan","امير":"amir","ماليه":"finance","خارجيه":"foreign","دفاع":"defense","داخليه":"interior","صحه":"health","تعليم":"education","عدل":"justice","اقتصاد":"economy","تجاره":"trade","زراعه":"agriculture","طاقه":"energy","نفط":"oil","بترول":"petroleum","نقل":"transport","عمل":"labor","سياحه":"tourism","ثقافه":"culture","رياضه":"sports","بيئه":"environment","مياه":"water","صناعه":"industry","اتصالات":"communications","اعلام":"information","سفير":"ambassador","محافظ":"governor","نائب":"deputy","تخطيط":"planning","اسكان":"housing","شباب":"youth"};
+const SYN={economy:["economic","economics"],transport:["transportation"],labor:["labour"],defense:["defence","national"],defence:["defense"],foreign:["external"],amir:["emir"],emir:["amir"],usa:["us"],sports:["sport"]};
+let D,L=[],filter="all",shown=12,logMode=false;
+const days=d=>Math.floor((Date.now()-Date.parse(d))/864e5);
+const fmt=d=>new Date(d).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+function query(s){
+  let t=" "+norm(s)+" ";const out=[];
+  for(const[a,b]of PHRASES)if(t.includes(" "+a+" ")){t=t.replace(" "+a+" "," ");out.push(...b.split(" ").map(w=>[w]))}
+  for(const w of t.split(" ").filter(Boolean)){if(["of","the","and","في","من"].includes(w))continue;
+    const m=TERMS[bare(w)]||TERMS[w];out.push([w,...(m?[m]:[]),...(SYN[m||w]||[])])}
+  return out;
+}
+const hit=(o,qs)=>qs.every(alts=>alts.some(a=>o.k.some(w=>w.startsWith(a)||bare(w).startsWith(bare(a)))));
+function info(o){
+  const by=`<a href="${esc(o.other_url)}" target="_blank" rel="noopener">${esc(o.other)}</a>`,since=o.since?`, in office since ${fmt(o.since)}`:o.as_of?`, listed on ${fmt(o.as_of)}`:"";
+  if(o.check=="newer")return `<span class="info"><b>Updated</b> from ${by}${since}.${o.cia_name?` The CIA still lists ${esc(o.cia_name)}.`:""}</span>`;
+  if(o.check=="added")return `<span class="info">${D.countries[o.slug].extra?"From":"<b>Added</b> from"} ${by}${since}</span>`;
+  if(o.check=="conflict")return `<span class="info"><span class="warn">Sources disagree:</span> ${by} lists ${esc(o.other_name)}</span>`;
+  if(o.check=="outdated")return `<span class="info"><span class="warn">Likely outdated:</span> the government changed after the CIA’s update</span>`;
+  return "";
+}
+function row(o){
+  const who=o.name?`<span class="en">${esc(o.name)}${o.honorific?`, ${esc(o.honorific)}`:""}${o.status=="acting"?'<span class="tag">Acting</span>':""}${o.check=="same"?`<span class="ok" role="img" title="Also listed by ${esc(o.other)}" aria-label="Confirmed by ${esc(o.other)}">✓</span>`:""}</span>
+    <span class="nm ${o.ar_source=="auto"?"auto":""}" lang="ar" dir="rtl" ${o.ar_source=="auto"?'title="Automatic spelling: verify before official use"':""}>${esc(o.name_ar)}</span>
+    <a href="${esc(o.google)}" target="_blank" rel="noopener" aria-label="Google ${esc(o.name)}">Google</a>`
+    :`<span class="none">${o.status=="vacant"?"Vacant":"Not listed by the CIA"}</span>`;
+  return `<div class="row"><span class="post">${esc(o.position)}</span>${who}${info(o)}</div>`;
+}
+function country(slug,rows){
+  const c=D.countries[slug],old=!c.extra&&days(c.updated)>D.stale_days,g=c.new_leader;
+  let sec="",h="";for(const o of rows){if(o.section!=sec){sec=o.section;if(sec)h+=`<div class="sub">${esc(sec)}</div>`}h+=row(o)}
+  return `<section><div class="ch"><h2>${esc(c.name)}</h2><span class="ar" lang="ar" dir="rtl">${esc(c.ar)}</span>
+   <span class="src">${c.extra?"Not on the CIA site":`<span class="${old?"old":""}">CIA updated ${fmt(c.updated)}</span> · <a href="${esc(c.url)}" target="_blank" rel="noopener">CIA page</a>`}</span></div>${g?`<div class="gov">New leader since the CIA’s update: ${esc(g.name)}${g.since?`, ${fmt(g.since)}`:""}. Ministers without a ✓ or an update note may have changed.</div>`:""}${h}</section>`;
+}
+function draw(){
+  const qs=query($("#q").value),only=$("#c").value;
+  if(logMode){
+    const r=L.filter(x=>(!only||x.country==D.countries[only].name)&&hit({k:words([x.country,x.position,x.before,x.after,x.change].join(" "))},qs));
+    $("#count").textContent=r.length?`${r.length} changes, newest first`:"";$("#more").hidden=true;
+    $("#list").innerHTML=r.length?`<div class="log">${r.slice(0,300).map(x=>`<div class="row"><span>${fmt(x.date)}</span><span><b>${esc(x.country)}</b><br><span class="post">${esc(x.position)}</span></span><span>${esc(x.change)}</span><span>${x.before?esc(x.before):""}${x.before&&x.after?" → ":""}<b>${esc(x.after)}</b></span></div>`).join("")}</div>`
+      :'<p class="empty">No changes recorded yet. The log starts from the second daily update.</p>';
+    return;
+  }
+  const g=new Map;let n=0;
+  for(const o of D.officials)if((filter=="all"||o.category==filter||filter=="new"&&(o.check=="newer"||o.check=="added"))&&(!only||o.slug==only)&&hit(o,qs)){n++;(g.get(o.slug)||g.set(o.slug,[]).get(o.slug)).push(o)}
+  // a country whose own name was typed exactly comes first (Niger before Nigeria)
+  const typed=new Set(qs.flat());let e=[...g];
+  if(typed.size)e.sort((a,b)=>score(b[0])-score(a[0]));
+  function score(s){const c=D.countries[s];return words(c.name+" "+c.ar).some(w=>typed.has(w))?1:0}
+  $("#count").textContent=n?`${n.toLocaleString("en")} ${n==1?"post":"posts"} in ${e.length} ${e.length==1?"country":"countries"}`:"";
+  $("#list").innerHTML=e.slice(0,shown).map(x=>country(...x)).join("")||'<p class="empty">Nothing matches. Try fewer words, or just the country name.</p>';
+  $("#more").hidden=e.length<=shown;
+}
+document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{filter=b.dataset.f;logMode=false;shown=12;press();draw()});
+$("#log").onclick=()=>{logMode=!logMode;press();draw()};
+function press(){document.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",!logMode&&b.dataset.f==filter));$("#log").setAttribute("aria-pressed",logMode)}
+let t;$("#q").oninput=()=>{clearTimeout(t);t=setTimeout(()=>{shown=12;draw()},80)};
+$("#c").onchange=()=>{shown=12;draw()};$("#more").onclick=()=>{shown+=24;draw()};
+Promise.all([fetch("data/officials.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch("data/changes.json",{cache:"no-cache"}).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,l])=>{
+  D=d;L=l;for(const o of D.officials){const c=D.countries[o.slug];o.k=words([c.name,c.ar,o.section,o.position,o.name,o.name_ar,o.cia_name].join(" "))}
+  const h=(Date.now()-Date.parse(D.checked))/36e5,e=Object.entries(D.countries);
+  $("#fresh").innerHTML=`${e.length} governments, ${D.officials.length.toLocaleString("en")} posts. ${D.officials.filter(o=>o.check=="newer").length.toLocaleString("en")} names are newer than the CIA’s. <span class="${h>72?"old":""}">Last checked ${fmt(D.checked)}${h>72?": the daily update may have stopped":""}</span>`;
+  $("#c").insertAdjacentHTML("beforeend",e.map(([s,c])=>`<option value="${esc(s)}">${esc(c.name)}</option>`).join(""));draw();
+}).catch(()=>{$("#fresh").textContent="The data has not been created yet. Run the daily update once, then reload."});
+</script>
+</body>
+</html>

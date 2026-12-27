@@ -3,7 +3,9 @@
 A searchable page and Excel file of heads of state, ministers, central bank governors and ambassadors
 for 199 governments. It updates itself every day at about 05:23 Riyadh time.
 
-- **Source:** CIA World Leaders public pages, and nothing else.
+- **Main source:** CIA World Leaders public pages.
+- **Newer names:** Wikipedia's lists of current leaders and of foreign, finance, defence and interior ministers (CC BY-SA 4.0),
+  the World Bank's list of governors (finance ministers and central banks), and Wikidata (other ministers).
 - **Arabic names:** your corrections, then Wikidata, then automatic spelling (marked `~` on the page, `auto` in Excel).
 - **Google:** every person has a search link.
 
@@ -39,9 +41,28 @@ Edit `data/arabic_names.csv` and add a line. The correction always wins from the
 
 Write the country and name as they appear on the page. Leave the country empty to apply it everywhere.
 
+## Which name wins
+The CIA name stays unless another source is demonstrably newer:
+
+1. The person took office after the CIA last updated that country, or
+2. the World Bank's dated list, published after the CIA's update, names someone else, or
+3. Wikipedia's protected leaders page names someone else and gives no start date.
+
+If Wikipedia and the World Bank disagree, the World Bank wins unless Wikipedia's person started less than 60 days before
+the list. A new minister on Wikipedia or Wikidata must still be there on the next day's reading before it counts, because
+anyone can edit those sites. Every replaced name shows its source, its start date and the name the CIA still has.
+
+| On the page | Meaning |
+|---|---|
+| Tick | A second source has the same person |
+| Updated / Added from ... | A newer name, or a post the CIA does not list |
+| Likely outdated | The leader changed after the CIA's update and nobody confirms this minister |
+| Sources disagree | Another source has a different name but no proof of being newer |
+
 ## Know the limits
 - The directory is as current as the CIA. A red date means that country has not been updated for over 180 days: verify first.
-- The CIA lists foreign governments only, so the United States is missing. Palestine is not listed either.
+- The CIA does not list the United States or Palestine. They show leaders and main ministers only, from the other sources.
+- Ministers outside foreign, finance, defence and interior depend on Wikidata, which is patchy. Many still come from the CIA alone.
 - If the CIA page for one country fails, yesterday's rows stay. If many fail, or the site refuses access, the update stops,
   the old data stays, and GitHub emails you.
 
@@ -50,8 +71,12 @@ Write the country and name as they appear on the page. Leave the country empty t
 |---|---|
 | `scripts/update.py` | The daily job |
 | `scripts/cia.py` | Reads the CIA pages |
+| `scripts/sources.py` | Reads Wikipedia, the World Bank and Wikidata |
+| `scripts/merge.py` | Decides which name is the newest |
 | `scripts/arabic.py` | Arabic names |
 | `scripts/excel.py` | Builds the Excel file |
 | `site/index.html` | The web page |
 | `data/officials.json` | Latest data (created by the first run) |
+| `data/cia.json` | What the CIA pages said, before merging |
+| `data/sources.json` | What the other sources said, and how each reading went |
 | `data/changes.csv` | Every change noticed, with its date |
