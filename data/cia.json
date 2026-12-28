@@ -1,1398 +1,1199 @@
 {
- "checked": "2026-12-27T11:13:09Z",
+ "checked": "2026-12-28T03:45:21Z",
  "countries": {
   "afghanistan": {
    "name": "Afghanistan",
    "ar": "أفغانستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/afghanistan/",
-   "updated": "2026-09-03",
-   "read_failed": false
+   "updated": "2026-09-03"
   },
   "albania": {
    "name": "Albania",
    "ar": "ألبانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/albania/",
-   "updated": "2024-07-31",
-   "read_failed": false
+   "updated": "2024-07-31"
   },
   "algeria": {
    "name": "Algeria",
    "ar": "الجزائر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/algeria/",
-   "updated": "2026-04-20",
-   "read_failed": false
+   "updated": "2026-04-20"
   },
   "andorra": {
    "name": "Andorra",
    "ar": "أندورا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/andorra/",
-   "updated": "2021-03-10",
-   "read_failed": false
+   "updated": "2021-03-10"
   },
   "angola": {
    "name": "Angola",
    "ar": "أنغولا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/angola/",
-   "updated": "2026-05-12",
-   "read_failed": false
+   "updated": "2026-05-12"
   },
   "antigua-and-barbuda": {
    "name": "Antigua and Barbuda",
    "ar": "أنتيغوا وبربودا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/antigua-and-barbuda/",
-   "updated": "2026-05-07",
-   "read_failed": false
+   "updated": "2026-05-07"
   },
   "argentina": {
    "name": "Argentina",
    "ar": "الأرجنتين",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/argentina/",
-   "updated": "2026-08-06",
-   "read_failed": false
+   "updated": "2026-08-06"
   },
   "armenia": {
    "name": "Armenia",
    "ar": "أرمينيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/armenia/",
-   "updated": "2026-09-11",
-   "read_failed": false
+   "updated": "2026-09-11"
   },
   "aruba": {
    "name": "Aruba",
    "ar": "أروبا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/aruba/",
-   "updated": "2022-11-17",
-   "read_failed": false
+   "updated": "2022-11-17"
   },
   "australia": {
    "name": "Australia",
    "ar": "أستراليا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/australia/",
-   "updated": "2026-08-17",
-   "read_failed": false
+   "updated": "2026-08-17"
   },
   "austria": {
    "name": "Austria",
    "ar": "النمسا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/austria/",
-   "updated": "2025-07-29",
-   "read_failed": false
+   "updated": "2025-07-29"
   },
   "azerbaijan": {
    "name": "Azerbaijan",
    "ar": "أذربيجان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/azerbaijan/",
-   "updated": "2026-05-12",
-   "read_failed": false
+   "updated": "2026-05-12"
   },
   "bahamas-the": {
    "name": "Bahamas, The",
    "ar": "جزر البهاما",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bahamas-the/",
-   "updated": "2026-06-30",
-   "read_failed": false
+   "updated": "2026-06-30"
   },
   "bahrain": {
    "name": "Bahrain",
    "ar": "البحرين",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bahrain/",
-   "updated": "2022-09-22",
-   "read_failed": false
+   "updated": "2022-09-22"
   },
   "bangladesh": {
    "name": "Bangladesh",
    "ar": "بنغلاديش",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bangladesh/",
-   "updated": "2026-08-31",
-   "read_failed": false
+   "updated": "2026-08-31"
   },
   "barbados": {
    "name": "Barbados",
    "ar": "بربادوس",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/barbados/",
-   "updated": "2026-03-03",
-   "read_failed": false
+   "updated": "2026-03-03"
   },
   "belarus": {
    "name": "Belarus",
    "ar": "بيلاروس",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/belarus/",
-   "updated": "2025-07-15",
-   "read_failed": false
+   "updated": "2025-07-15"
   },
   "belgium": {
    "name": "Belgium",
    "ar": "بلجيكا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/belgium/",
-   "updated": "2026-05-08",
-   "read_failed": false
+   "updated": "2026-05-08"
   },
   "belize": {
    "name": "Belize",
    "ar": "بليز",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/belize/",
-   "updated": "2026-07-14",
-   "read_failed": false
+   "updated": "2026-07-14"
   },
   "benin": {
    "name": "Benin",
    "ar": "بنين",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/benin/",
-   "updated": "2025-12-15",
-   "read_failed": false
+   "updated": "2025-12-15"
   },
   "bermuda": {
    "name": "Bermuda",
    "ar": "برمودا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bermuda/",
-   "updated": "2022-07-05",
-   "read_failed": false
+   "updated": "2022-07-05"
   },
   "bhutan": {
    "name": "Bhutan",
    "ar": "بوتان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bhutan/",
-   "updated": "2026-06-01",
-   "read_failed": false
+   "updated": "2026-06-01"
   },
   "bolivia": {
    "name": "Bolivia",
    "ar": "بوليفيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bolivia/",
-   "updated": "2026-10-19",
-   "read_failed": false
+   "updated": "2026-10-19"
   },
   "bosnia-and-herzegovina": {
    "name": "Bosnia and Herzegovina",
    "ar": "البوسنة والهرسك",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bosnia-and-herzegovina/",
-   "updated": "2023-12-05",
-   "read_failed": false
+   "updated": "2023-12-05"
   },
   "botswana": {
    "name": "Botswana",
    "ar": "بوتسوانا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/botswana/",
-   "updated": "2026-05-20",
-   "read_failed": false
+   "updated": "2026-05-20"
   },
   "brazil": {
    "name": "Brazil",
    "ar": "البرازيل",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brazil/",
-   "updated": "2026-05-11",
-   "read_failed": false
+   "updated": "2026-05-11"
   },
   "brunei": {
    "name": "Brunei",
    "ar": "بروناي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/brunei/",
-   "updated": "2026-11-05",
-   "read_failed": false
+   "updated": "2026-11-05"
   },
   "bulgaria": {
    "name": "Bulgaria",
    "ar": "بلغاريا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/bulgaria/",
-   "updated": "2026-07-02",
-   "read_failed": false
+   "updated": "2026-07-02"
   },
   "burkina-faso": {
    "name": "Burkina Faso",
    "ar": "بوركينا فاسو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burkina-faso/",
-   "updated": "2026-05-27",
-   "read_failed": false
+   "updated": "2026-05-27"
   },
   "burma": {
    "name": "Burma",
    "ar": "ميانمار",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burma/",
-   "updated": "2026-10-13",
-   "read_failed": false
+   "updated": "2026-10-13"
   },
   "burundi": {
    "name": "Burundi",
    "ar": "بوروندي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burundi/",
-   "updated": "2026-05-05",
-   "read_failed": false
+   "updated": "2026-05-05"
   },
   "cabo-verde": {
    "name": "Cabo Verde",
    "ar": "الرأس الأخضر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/cabo-verde/",
-   "updated": "2022-09-21",
-   "read_failed": false
+   "updated": "2022-09-21"
   },
   "cambodia": {
    "name": "Cambodia",
    "ar": "كمبوديا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/cambodia/",
-   "updated": "2025-01-03",
-   "read_failed": false
+   "updated": "2025-01-03"
   },
   "cameroon": {
    "name": "Cameroon",
    "ar": "الكاميرون",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/cameroon/",
-   "updated": "2024-06-05",
-   "read_failed": false
+   "updated": "2024-06-05"
   },
   "canada": {
    "name": "Canada",
    "ar": "كندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/canada/",
-   "updated": "2025-05-14",
-   "read_failed": false
+   "updated": "2025-05-14"
   },
   "central-african-republic": {
    "name": "Central African Republic",
    "ar": "جمهورية أفريقيا الوسطى",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/central-african-republic/",
-   "updated": "2026-07-29",
-   "read_failed": false
+   "updated": "2026-07-29"
   },
   "chad": {
    "name": "Chad",
    "ar": "تشاد",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chad/",
-   "updated": "2025-02-12",
-   "read_failed": false
+   "updated": "2025-02-12"
   },
   "chile": {
    "name": "Chile",
    "ar": "تشيلي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/chile/",
-   "updated": "2026-12-11",
-   "read_failed": false
+   "updated": "2026-12-11"
   },
   "china": {
    "name": "China",
    "ar": "الصين",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/china/",
-   "updated": "2025-08-07",
-   "read_failed": false
+   "updated": "2025-08-07"
   },
   "colombia": {
    "name": "Colombia",
    "ar": "كولومبيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/colombia/",
-   "updated": "2026-11-30",
-   "read_failed": false
+   "updated": "2026-11-30"
   },
   "comoros": {
    "name": "Comoros",
    "ar": "جزر القمر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/comoros/",
-   "updated": "2026-02-11",
-   "read_failed": false
+   "updated": "2026-02-11"
   },
   "congo-democratic-republic-of-the": {
    "name": "Congo, Democratic Republic of the",
    "ar": "جمهورية الكونغو الديمقراطية",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-democratic-republic-of-the/",
-   "updated": "2025-08-15",
-   "read_failed": false
+   "updated": "2025-08-15"
   },
   "congo-republic-of-the": {
    "name": "Congo, Republic of the",
    "ar": "جمهورية الكونغو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/congo-republic-of-the/",
-   "updated": "2026-06-23",
-   "read_failed": false
+   "updated": "2026-06-23"
   },
   "cook-islands": {
    "name": "Cook Islands",
    "ar": "جزر كوك",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/cook-islands/",
-   "updated": "2024-02-22",
-   "read_failed": false
+   "updated": "2024-02-22"
   },
   "costa-rica": {
    "name": "Costa Rica",
    "ar": "كوستاريكا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/costa-rica/",
-   "updated": "2026-11-20",
-   "read_failed": false
+   "updated": "2026-11-20"
   },
   "cote-divoire": {
    "name": "Cote d'Ivoire",
    "ar": "ساحل العاج",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/cote-divoire/",
-   "updated": "2024-06-05",
-   "read_failed": false
+   "updated": "2024-06-05"
   },
   "croatia": {
    "name": "Croatia",
    "ar": "كرواتيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/croatia/",
-   "updated": "2026-06-24",
-   "read_failed": false
+   "updated": "2026-06-24"
   },
   "cuba": {
    "name": "Cuba",
    "ar": "كوبا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/cuba/",
-   "updated": "2026-04-17",
-   "read_failed": false
+   "updated": "2026-04-17"
   },
   "cyprus": {
    "name": "Cyprus",
    "ar": "قبرص",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/cyprus/",
-   "updated": "2026-09-22",
-   "read_failed": false
+   "updated": "2026-09-22"
   },
   "czechia": {
    "name": "Czechia",
    "ar": "التشيك",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/czechia/",
-   "updated": "2026-02-25",
-   "read_failed": false
+   "updated": "2026-02-25"
   },
   "denmark": {
    "name": "Denmark",
    "ar": "الدنمارك",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/denmark/",
-   "updated": "2026-07-23",
-   "read_failed": false
+   "updated": "2026-07-23"
   },
   "djibouti": {
    "name": "Djibouti",
    "ar": "جيبوتي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/djibouti/",
-   "updated": "2025-08-08",
-   "read_failed": false
+   "updated": "2025-08-08"
   },
   "dominica": {
    "name": "Dominica",
    "ar": "دومينيكا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/dominica/",
-   "updated": "2024-09-25",
-   "read_failed": false
+   "updated": "2024-09-25"
   },
   "dominican-republic": {
    "name": "Dominican Republic",
    "ar": "جمهورية الدومينيكان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/dominican-republic/",
-   "updated": "2026-10-21",
-   "read_failed": false
+   "updated": "2026-10-21"
   },
   "ecuador": {
    "name": "Ecuador",
    "ar": "الإكوادور",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ecuador/",
-   "updated": "2026-12-02",
-   "read_failed": false
+   "updated": "2026-12-02"
   },
   "egypt": {
    "name": "Egypt",
    "ar": "مصر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/egypt/",
-   "updated": "2026-06-02",
-   "read_failed": false
+   "updated": "2026-06-02"
   },
   "el-salvador": {
    "name": "El Salvador",
    "ar": "السلفادور",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/el-salvador/",
-   "updated": "2025-06-06",
-   "read_failed": false
+   "updated": "2025-06-06"
   },
   "equatorial-guinea": {
    "name": "Equatorial Guinea",
    "ar": "غينيا الاستوائية",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/equatorial-guinea/",
-   "updated": "2025-07-07",
-   "read_failed": false
+   "updated": "2025-07-07"
   },
   "eritrea": {
    "name": "Eritrea",
    "ar": "إريتريا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/eritrea/",
-   "updated": "2024-10-07",
-   "read_failed": false
+   "updated": "2024-10-07"
   },
   "estonia": {
    "name": "Estonia",
    "ar": "إستونيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/estonia/",
-   "updated": "2026-11-12",
-   "read_failed": false
+   "updated": "2026-11-12"
   },
   "eswatini": {
    "name": "Eswatini",
    "ar": "إسواتيني",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/eswatini/",
-   "updated": "2024-06-24",
-   "read_failed": false
+   "updated": "2024-06-24"
   },
   "ethiopia": {
    "name": "Ethiopia",
    "ar": "إثيوبيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ethiopia/",
-   "updated": "2025-03-10",
-   "read_failed": false
+   "updated": "2025-03-10"
   },
   "fiji": {
    "name": "Fiji",
    "ar": "فيجي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/fiji/",
-   "updated": "2026-08-05",
-   "read_failed": false
+   "updated": "2026-08-05"
   },
   "finland": {
    "name": "Finland",
    "ar": "فنلندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/finland/",
-   "updated": "2026-08-20",
-   "read_failed": false
+   "updated": "2026-08-20"
   },
   "france": {
    "name": "France",
    "ar": "فرنسا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/france/",
-   "updated": "2025-11-18",
-   "read_failed": false
+   "updated": "2025-11-18"
   },
   "gabon": {
    "name": "Gabon",
    "ar": "الغابون",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gabon/",
-   "updated": "2026-10-16",
-   "read_failed": false
+   "updated": "2026-10-16"
   },
   "gambia-the": {
    "name": "Gambia, The",
    "ar": "غامبيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/gambia-the/",
-   "updated": "2024-04-05",
-   "read_failed": false
+   "updated": "2024-04-05"
   },
   "georgia": {
    "name": "Georgia",
    "ar": "جورجيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/georgia/",
-   "updated": "2026-10-16",
-   "read_failed": false
+   "updated": "2026-10-16"
   },
   "germany": {
    "name": "Germany",
    "ar": "ألمانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/germany/",
-   "updated": "2026-10-20",
-   "read_failed": false
+   "updated": "2026-10-20"
   },
   "ghana": {
    "name": "Ghana",
    "ar": "غانا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ghana/",
-   "updated": "2025-12-15",
-   "read_failed": false
+   "updated": "2025-12-15"
   },
   "greece": {
    "name": "Greece",
    "ar": "اليونان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/greece/",
-   "updated": "2026-04-23",
-   "read_failed": false
+   "updated": "2026-04-23"
   },
   "grenada": {
    "name": "Grenada",
    "ar": "غرينادا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/grenada/",
-   "updated": "2026-11-23",
-   "read_failed": false
+   "updated": "2026-11-23"
   },
   "guatemala": {
    "name": "Guatemala",
    "ar": "غواتيمالا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/guatemala/",
-   "updated": "2026-07-14",
-   "read_failed": false
+   "updated": "2026-07-14"
   },
   "guinea": {
    "name": "Guinea",
    "ar": "غينيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/guinea/",
-   "updated": "2026-07-29",
-   "read_failed": false
+   "updated": "2026-07-29"
   },
   "guinea-bissau": {
    "name": "Guinea-Bissau",
    "ar": "غينيا بيساو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/guinea-bissau/",
-   "updated": "2026-06-04",
-   "read_failed": false
+   "updated": "2026-06-04"
   },
   "guyana": {
    "name": "Guyana",
    "ar": "غيانا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/guyana/",
-   "updated": "2025-09-25",
-   "read_failed": false
+   "updated": "2025-09-25"
   },
   "haiti": {
    "name": "Haiti",
    "ar": "هايتي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/haiti/",
-   "updated": "2026-03-10",
-   "read_failed": false
+   "updated": "2026-03-10"
   },
   "holy-see-vatican-city": {
    "name": "Holy See (Vatican City)",
    "ar": "الفاتيكان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/holy-see-vatican-city/",
-   "updated": "2022-07-14",
-   "read_failed": false
+   "updated": "2022-07-14"
   },
   "honduras": {
    "name": "Honduras",
    "ar": "هندوراس",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/honduras/",
-   "updated": "2026-09-17",
-   "read_failed": false
+   "updated": "2026-09-17"
   },
   "hungary": {
    "name": "Hungary",
    "ar": "المجر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/hungary/",
-   "updated": "2026-10-08",
-   "read_failed": false
+   "updated": "2026-10-08"
   },
   "iceland": {
    "name": "Iceland",
    "ar": "آيسلندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iceland/",
-   "updated": "2026-01-16",
-   "read_failed": false
+   "updated": "2026-01-16"
   },
   "india": {
    "name": "India",
    "ar": "الهند",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/india/",
-   "updated": "2026-08-07",
-   "read_failed": false
+   "updated": "2026-08-07"
   },
   "indonesia": {
    "name": "Indonesia",
    "ar": "إندونيسيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/indonesia/",
-   "updated": "2025-08-21",
-   "read_failed": false
+   "updated": "2025-08-21"
   },
   "iran": {
    "name": "Iran",
    "ar": "إيران",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iran/",
-   "updated": "2024-10-10",
-   "read_failed": false
+   "updated": "2024-10-10"
   },
   "iraq": {
    "name": "Iraq",
    "ar": "العراق",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/iraq/",
-   "updated": "2026-11-03",
-   "read_failed": false
+   "updated": "2026-11-03"
   },
   "ireland": {
    "name": "Ireland",
    "ar": "أيرلندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ireland/",
-   "updated": "2025-11-20",
-   "read_failed": false
+   "updated": "2025-11-20"
   },
   "israel": {
    "name": "Israel",
    "ar": "إسرائيل",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/israel/",
-   "updated": "2024-11-12",
-   "read_failed": false
+   "updated": "2024-11-12"
   },
   "italy": {
    "name": "Italy",
    "ar": "إيطاليا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/italy/",
-   "updated": "2025-03-14",
-   "read_failed": false
+   "updated": "2025-03-14"
   },
   "jamaica": {
    "name": "Jamaica",
    "ar": "جامايكا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/jamaica/",
-   "updated": "2025-06-04",
-   "read_failed": false
+   "updated": "2025-06-04"
   },
   "japan": {
    "name": "Japan",
    "ar": "اليابان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/japan/",
-   "updated": "2025-05-23",
-   "read_failed": false
+   "updated": "2025-05-23"
   },
   "jordan": {
    "name": "Jordan",
    "ar": "الأردن",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/jordan/",
-   "updated": "2025-12-04",
-   "read_failed": false
+   "updated": "2025-12-04"
   },
   "kazakhstan": {
    "name": "Kazakhstan",
    "ar": "كازاخستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/",
-   "updated": "2026-12-04",
-   "read_failed": false
+   "updated": "2026-12-04"
   },
   "kenya": {
    "name": "Kenya",
    "ar": "كينيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kenya/",
-   "updated": "2025-08-08",
-   "read_failed": false
+   "updated": "2025-08-08"
   },
   "kiribati": {
    "name": "Kiribati",
    "ar": "كيريباتي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kiribati/",
-   "updated": "2024-12-02",
-   "read_failed": false
+   "updated": "2024-12-02"
   },
   "korea-north": {
    "name": "Korea, North",
    "ar": "كوريا الشمالية",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/korea-north/",
-   "updated": "2023-01-04",
-   "read_failed": false
+   "updated": "2023-01-04"
   },
   "korea-south": {
    "name": "Korea, South",
    "ar": "كوريا الجنوبية",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/korea-south/",
-   "updated": "2026-12-18",
-   "read_failed": false
+   "updated": "2026-12-18"
   },
   "kosovo": {
    "name": "Kosovo",
    "ar": "كوسوفو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kosovo/",
-   "updated": "2026-08-10",
-   "read_failed": false
+   "updated": "2026-08-10"
   },
   "kuwait": {
    "name": "Kuwait",
    "ar": "الكويت",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kuwait/",
-   "updated": "2024-07-10",
-   "read_failed": false
+   "updated": "2024-07-10"
   },
   "kyrgyzstan": {
    "name": "Kyrgyzstan",
    "ar": "قيرغيزستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kyrgyzstan/",
-   "updated": "2026-12-01",
-   "read_failed": false
+   "updated": "2026-12-01"
   },
   "laos": {
    "name": "Laos",
    "ar": "لاوس",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/laos/",
-   "updated": "2026-10-05",
-   "read_failed": false
+   "updated": "2026-10-05"
   },
   "latvia": {
    "name": "Latvia",
    "ar": "لاتفيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/latvia/",
-   "updated": "2026-11-23",
-   "read_failed": false
+   "updated": "2026-11-23"
   },
   "lebanon": {
    "name": "Lebanon",
    "ar": "لبنان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/lebanon/",
-   "updated": "2025-03-27",
-   "read_failed": false
+   "updated": "2025-03-27"
   },
   "lesotho": {
    "name": "Lesotho",
    "ar": "ليسوتو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/lesotho/",
-   "updated": "2026-06-05",
-   "read_failed": false
+   "updated": "2026-06-05"
   },
   "liberia": {
    "name": "Liberia",
    "ar": "ليبيريا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/liberia/",
-   "updated": "2026-03-11",
-   "read_failed": false
+   "updated": "2026-03-11"
   },
   "libya": {
    "name": "Libya",
    "ar": "ليبيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/libya/",
-   "updated": "2026-04-28",
-   "read_failed": false
+   "updated": "2026-04-28"
   },
   "liechtenstein": {
    "name": "Liechtenstein",
    "ar": "ليختنشتاين",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/liechtenstein/",
-   "updated": "2022-09-21",
-   "read_failed": false
+   "updated": "2022-09-21"
   },
   "lithuania": {
    "name": "Lithuania",
    "ar": "ليتوانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/lithuania/",
-   "updated": "2025-12-15",
-   "read_failed": false
+   "updated": "2025-12-15"
   },
   "luxembourg": {
    "name": "Luxembourg",
    "ar": "لوكسمبورغ",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/luxembourg/",
-   "updated": "2025-12-15",
-   "read_failed": false
+   "updated": "2025-12-15"
   },
   "madagascar": {
    "name": "Madagascar",
    "ar": "مدغشقر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/madagascar/",
-   "updated": "2026-08-10",
-   "read_failed": false
+   "updated": "2026-08-10"
   },
   "malawi": {
    "name": "Malawi",
    "ar": "ملاوي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/malawi/",
-   "updated": "2026-08-25",
-   "read_failed": false
+   "updated": "2026-08-25"
   },
   "malaysia": {
    "name": "Malaysia",
    "ar": "ماليزيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/malaysia/",
-   "updated": "2025-08-21",
-   "read_failed": false
+   "updated": "2025-08-21"
   },
   "maldives": {
    "name": "Maldives",
    "ar": "جزر المالديف",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/maldives/",
-   "updated": "2026-04-16",
-   "read_failed": false
+   "updated": "2026-04-16"
   },
   "mali": {
    "name": "Mali",
    "ar": "مالي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mali/",
-   "updated": "2026-08-24",
-   "read_failed": false
+   "updated": "2026-08-24"
   },
   "malta": {
    "name": "Malta",
    "ar": "مالطا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/malta/",
-   "updated": "2024-04-05",
-   "read_failed": false
+   "updated": "2024-04-05"
   },
   "marshall-islands": {
    "name": "Marshall Islands",
    "ar": "جزر مارشال",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/marshall-islands/",
-   "updated": "2026-09-02",
-   "read_failed": false
+   "updated": "2026-09-02"
   },
   "mauritania": {
    "name": "Mauritania",
    "ar": "موريتانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mauritania/",
-   "updated": "2026-04-01",
-   "read_failed": false
+   "updated": "2026-04-01"
   },
   "mauritius": {
    "name": "Mauritius",
    "ar": "موريشيوس",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mauritius/",
-   "updated": "2025-09-25",
-   "read_failed": false
+   "updated": "2025-09-25"
   },
   "mexico": {
    "name": "Mexico",
    "ar": "المكسيك",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mexico/",
-   "updated": "2026-06-23",
-   "read_failed": false
+   "updated": "2026-06-23"
   },
   "micronesia-federated-states-of": {
    "name": "Micronesia, Federated States of",
    "ar": "ميكرونيزيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/micronesia-federated-states-of/",
-   "updated": "2026-05-20",
-   "read_failed": false
+   "updated": "2026-05-20"
   },
   "moldova": {
    "name": "Moldova",
    "ar": "مولدوفا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/moldova/",
-   "updated": "2026-09-25",
-   "read_failed": false
+   "updated": "2026-09-25"
   },
   "monaco": {
    "name": "Monaco",
    "ar": "موناكو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/monaco/",
-   "updated": "2022-09-13",
-   "read_failed": false
+   "updated": "2022-09-13"
   },
   "mongolia": {
    "name": "Mongolia",
    "ar": "منغوليا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mongolia/",
-   "updated": "2026-11-20",
-   "read_failed": false
+   "updated": "2026-11-20"
   },
   "montenegro": {
    "name": "Montenegro",
    "ar": "الجبل الأسود",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/montenegro/",
-   "updated": "2026-08-03",
-   "read_failed": false
+   "updated": "2026-08-03"
   },
   "morocco": {
    "name": "Morocco",
    "ar": "المغرب",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/morocco/",
-   "updated": "2026-09-29",
-   "read_failed": false
+   "updated": "2026-09-29"
   },
   "mozambique": {
    "name": "Mozambique",
    "ar": "موزمبيق",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mozambique/",
-   "updated": "2025-02-13",
-   "read_failed": false
+   "updated": "2025-02-13"
   },
   "namibia": {
    "name": "Namibia",
    "ar": "ناميبيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/namibia/",
-   "updated": "2026-04-15",
-   "read_failed": false
+   "updated": "2026-04-15"
   },
   "nauru": {
    "name": "Nauru",
    "ar": "ناورو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nauru/",
-   "updated": "2026-01-16",
-   "read_failed": false
+   "updated": "2026-01-16"
   },
   "nepal": {
    "name": "Nepal",
    "ar": "نيبال",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nepal/",
-   "updated": "2026-06-02",
-   "read_failed": false
+   "updated": "2026-06-02"
   },
   "netherlands": {
    "name": "Netherlands",
    "ar": "هولندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/netherlands/",
-   "updated": "2026-05-08",
-   "read_failed": false
+   "updated": "2026-05-08"
   },
   "new-zealand": {
    "name": "New Zealand",
    "ar": "نيوزيلندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/new-zealand/",
-   "updated": "2026-08-17",
-   "read_failed": false
+   "updated": "2026-08-17"
   },
   "nicaragua": {
    "name": "Nicaragua",
    "ar": "نيكاراغوا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nicaragua/",
-   "updated": "2026-09-18",
-   "read_failed": false
+   "updated": "2026-09-18"
   },
   "niger": {
    "name": "Niger",
    "ar": "النيجر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/niger/",
-   "updated": "2025-06-17",
-   "read_failed": false
+   "updated": "2025-06-17"
   },
   "nigeria": {
    "name": "Nigeria",
    "ar": "نيجيريا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nigeria/",
-   "updated": "2026-05-05",
-   "read_failed": false
+   "updated": "2026-05-05"
   },
   "niue": {
    "name": "Niue",
    "ar": "نيوي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/niue/",
-   "updated": "2026-05-20",
-   "read_failed": false
+   "updated": "2026-05-20"
   },
   "north-macedonia": {
    "name": "North Macedonia",
    "ar": "مقدونيا الشمالية",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/north-macedonia/",
-   "updated": "2025-06-30",
-   "read_failed": false
+   "updated": "2025-06-30"
   },
   "norway": {
    "name": "Norway",
    "ar": "النرويج",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/norway/",
-   "updated": "2026-09-25",
-   "read_failed": false
+   "updated": "2026-09-25"
   },
   "oman": {
    "name": "Oman",
    "ar": "عُمان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/oman/",
-   "updated": "2025-06-05",
-   "read_failed": false
+   "updated": "2025-06-05"
   },
   "pakistan": {
    "name": "Pakistan",
    "ar": "باكستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/pakistan/",
-   "updated": "2025-09-09",
-   "read_failed": false
+   "updated": "2025-09-09"
   },
   "palau": {
    "name": "Palau",
    "ar": "بالاو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/palau/",
-   "updated": "2025-06-04",
-   "read_failed": false
+   "updated": "2025-06-04"
   },
   "panama": {
    "name": "Panama",
    "ar": "بنما",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/panama/",
-   "updated": "2026-09-14",
-   "read_failed": false
+   "updated": "2026-09-14"
   },
   "papua-new-guinea": {
    "name": "Papua New Guinea",
    "ar": "بابوا غينيا الجديدة",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/papua-new-guinea/",
-   "updated": "2026-07-15",
-   "read_failed": false
+   "updated": "2026-07-15"
   },
   "paraguay": {
    "name": "Paraguay",
    "ar": "باراغواي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/paraguay/",
-   "updated": "2024-09-20",
-   "read_failed": false
+   "updated": "2024-09-20"
   },
   "peru": {
    "name": "Peru",
    "ar": "بيرو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/peru/",
-   "updated": "2026-11-30",
-   "read_failed": false
+   "updated": "2026-11-30"
   },
   "philippines": {
    "name": "Philippines",
    "ar": "الفلبين",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/philippines/",
-   "updated": "2024-10-09",
-   "read_failed": false
+   "updated": "2024-10-09"
   },
   "poland": {
    "name": "Poland",
    "ar": "بولندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/poland/",
-   "updated": "2025-08-06",
-   "read_failed": false
+   "updated": "2025-08-06"
   },
   "portugal": {
    "name": "Portugal",
    "ar": "البرتغال",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/portugal/",
-   "updated": "2025-01-17",
-   "read_failed": false
+   "updated": "2025-01-17"
   },
   "qatar": {
    "name": "Qatar",
    "ar": "قطر",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/qatar/",
-   "updated": "2023-03-08",
-   "read_failed": false
+   "updated": "2023-03-08"
   },
   "romania": {
    "name": "Romania",
    "ar": "رومانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/romania/",
-   "updated": "2026-03-05",
-   "read_failed": false
+   "updated": "2026-03-05"
   },
   "russia": {
    "name": "Russia",
    "ar": "روسيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/russia/",
-   "updated": "2024-06-18",
-   "read_failed": false
+   "updated": "2024-06-18"
   },
   "rwanda": {
    "name": "Rwanda",
    "ar": "رواندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/rwanda/",
-   "updated": "2026-12-18",
-   "read_failed": false
+   "updated": "2026-12-18"
   },
   "saint-kitts-and-nevis": {
    "name": "Saint Kitts and Nevis",
    "ar": "سانت كيتس ونيفيس",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/saint-kitts-and-nevis/",
-   "updated": "2024-08-29",
-   "read_failed": false
+   "updated": "2024-08-29"
   },
   "saint-lucia": {
    "name": "Saint Lucia",
    "ar": "سانت لوسيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/saint-lucia/",
-   "updated": "2025-12-22",
-   "read_failed": false
+   "updated": "2025-12-22"
   },
   "saint-vincent-and-the-grenadines": {
    "name": "Saint Vincent and the Grenadines",
    "ar": "سانت فنسنت وجزر غرينادين",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/saint-vincent-and-the-grenadines/",
-   "updated": "2026-03-03",
-   "read_failed": false
+   "updated": "2026-03-03"
   },
   "samoa": {
    "name": "Samoa",
    "ar": "ساموا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/samoa/",
-   "updated": "2026-08-27",
-   "read_failed": false
+   "updated": "2026-08-27"
   },
   "san-marino": {
    "name": "San Marino",
    "ar": "سان مارينو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/san-marino/",
-   "updated": "2021-03-11",
-   "read_failed": false
+   "updated": "2021-03-11"
   },
   "sao-tome-and-principe": {
    "name": "Sao Tome and Principe",
    "ar": "ساو تومي وبرينسيبي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/sao-tome-and-principe/",
-   "updated": "2026-11-23",
-   "read_failed": false
+   "updated": "2026-11-23"
   },
   "saudi-arabia": {
    "name": "Saudi Arabia",
    "ar": "المملكة العربية السعودية",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/saudi-arabia/",
-   "updated": "2022-09-15",
-   "read_failed": false
+   "updated": "2022-09-15"
   },
   "senegal": {
    "name": "Senegal",
    "ar": "السنغال",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/senegal/",
-   "updated": "2026-06-03",
-   "read_failed": false
+   "updated": "2026-06-03"
   },
   "serbia": {
    "name": "Serbia",
    "ar": "صربيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/serbia/",
-   "updated": "2025-04-17",
-   "read_failed": false
+   "updated": "2025-04-17"
   },
   "seychelles": {
    "name": "Seychelles",
    "ar": "سيشل",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/seychelles/",
-   "updated": "2026-11-18",
-   "read_failed": false
+   "updated": "2026-11-18"
   },
   "sierra-leone": {
    "name": "Sierra Leone",
    "ar": "سيراليون",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/sierra-leone/",
-   "updated": "2024-12-27",
-   "read_failed": false
+   "updated": "2024-12-27"
   },
   "singapore": {
    "name": "Singapore",
    "ar": "سنغافورة",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/singapore/",
-   "updated": "2025-05-27",
-   "read_failed": false
+   "updated": "2025-05-27"
   },
   "slovakia": {
    "name": "Slovakia",
    "ar": "سلوفاكيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/slovakia/",
-   "updated": "2026-02-25",
-   "read_failed": false
+   "updated": "2026-02-25"
   },
   "slovenia": {
    "name": "Slovenia",
    "ar": "سلوفينيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/slovenia/",
-   "updated": "2026-06-11",
-   "read_failed": false
+   "updated": "2026-06-11"
   },
   "solomon-islands": {
    "name": "Solomon Islands",
    "ar": "جزر سليمان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/solomon-islands/",
-   "updated": "2026-09-09",
-   "read_failed": false
+   "updated": "2026-09-09"
   },
   "somalia": {
    "name": "Somalia",
    "ar": "الصومال",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/somalia/",
-   "updated": "2025-08-07",
-   "read_failed": false
+   "updated": "2025-08-07"
   },
   "south-africa": {
    "name": "South Africa",
    "ar": "جنوب أفريقيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/south-africa/",
-   "updated": "2026-07-07",
-   "read_failed": false
+   "updated": "2026-07-07"
   },
   "south-sudan": {
    "name": "South Sudan",
    "ar": "جنوب السودان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/south-sudan/",
-   "updated": "2026-09-24",
-   "read_failed": false
+   "updated": "2026-09-24"
   },
   "spain": {
    "name": "Spain",
    "ar": "إسبانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/spain/",
-   "updated": "2025-01-17",
-   "read_failed": false
+   "updated": "2025-01-17"
   },
   "sri-lanka": {
    "name": "Sri Lanka",
    "ar": "سريلانكا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/sri-lanka/",
-   "updated": "2026-04-23",
-   "read_failed": false
+   "updated": "2026-04-23"
   },
   "sudan": {
    "name": "Sudan",
    "ar": "السودان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/sudan/",
-   "updated": "2022-09-12",
-   "read_failed": false
+   "updated": "2022-09-12"
   },
   "suriname": {
    "name": "Suriname",
    "ar": "سورينام",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/suriname/",
-   "updated": "2026-11-23",
-   "read_failed": false
+   "updated": "2026-11-23"
   },
   "sweden": {
    "name": "Sweden",
    "ar": "السويد",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/sweden/",
-   "updated": "2026-12-08",
-   "read_failed": false
+   "updated": "2026-12-08"
   },
   "switzerland": {
    "name": "Switzerland",
    "ar": "سويسرا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/switzerland/",
-   "updated": "2025-04-30",
-   "read_failed": false
+   "updated": "2025-04-30"
   },
   "syria": {
    "name": "Syria",
    "ar": "سوريا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/syria/",
-   "updated": "2025-12-12",
-   "read_failed": false
+   "updated": "2025-12-12"
   },
   "taiwan": {
    "name": "Taiwan",
    "ar": "تايوان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/taiwan/",
-   "updated": "2026-07-14",
-   "read_failed": false
+   "updated": "2026-07-14"
   },
   "tajikistan": {
    "name": "Tajikistan",
    "ar": "طاجيكستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tajikistan/",
-   "updated": "2025-12-18",
-   "read_failed": false
+   "updated": "2025-12-18"
   },
   "tanzania": {
    "name": "Tanzania",
    "ar": "تنزانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tanzania/",
-   "updated": "2026-10-05",
-   "read_failed": false
+   "updated": "2026-10-05"
   },
   "thailand": {
    "name": "Thailand",
    "ar": "تايلاند",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/thailand/",
-   "updated": "2026-04-07",
-   "read_failed": false
+   "updated": "2026-04-07"
   },
   "timor-leste": {
    "name": "Timor-Leste",
    "ar": "تيمور الشرقية",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/timor-leste/",
-   "updated": "2024-10-23",
-   "read_failed": false
+   "updated": "2024-10-23"
   },
   "togo": {
    "name": "Togo",
    "ar": "توغو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/togo/",
-   "updated": "2025-12-15",
-   "read_failed": false
+   "updated": "2025-12-15"
   },
   "tonga": {
    "name": "Tonga",
    "ar": "تونغا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tonga/",
-   "updated": "2026-08-20",
-   "read_failed": false
+   "updated": "2026-08-20"
   },
   "trinidad-and-tobago": {
    "name": "Trinidad and Tobago",
    "ar": "ترينيداد وتوباغو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/trinidad-and-tobago/",
-   "updated": "2025-09-15",
-   "read_failed": false
+   "updated": "2025-09-15"
   },
   "tunisia": {
    "name": "Tunisia",
    "ar": "تونس",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tunisia/",
-   "updated": "2025-07-28",
-   "read_failed": false
+   "updated": "2025-07-28"
   },
   "turkey": {
    "name": "Turkey",
    "ar": "تركيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/turkey/",
-   "updated": "2026-02-25",
-   "read_failed": false
+   "updated": "2026-02-25"
   },
   "turkmenistan": {
    "name": "Turkmenistan",
    "ar": "تركمانستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/turkmenistan/",
-   "updated": "2026-03-10",
-   "read_failed": false
+   "updated": "2026-03-10"
   },
   "tuvalu": {
    "name": "Tuvalu",
    "ar": "توفالو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/tuvalu/",
-   "updated": "2026-10-01",
-   "read_failed": false
+   "updated": "2026-10-01"
   },
   "uganda": {
    "name": "Uganda",
    "ar": "أوغندا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/uganda/",
-   "updated": "2026-08-20",
-   "read_failed": false
+   "updated": "2026-08-20"
   },
   "ukraine": {
    "name": "Ukraine",
    "ar": "أوكرانيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/ukraine/",
-   "updated": "2026-09-04",
-   "read_failed": false
+   "updated": "2026-09-04"
   },
   "united-arab-emirates": {
    "name": "United Arab Emirates",
    "ar": "الإمارات العربية المتحدة",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/united-arab-emirates/",
-   "updated": "2025-06-25",
-   "read_failed": false
+   "updated": "2025-06-25"
   },
   "united-kingdom": {
    "name": "United Kingdom",
    "ar": "المملكة المتحدة",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/united-kingdom/",
-   "updated": "2026-07-23",
-   "read_failed": false
+   "updated": "2026-07-23"
   },
   "uruguay": {
    "name": "Uruguay",
    "ar": "أورغواي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/uruguay/",
-   "updated": "2025-05-27",
-   "read_failed": false
+   "updated": "2025-05-27"
   },
   "uzbekistan": {
    "name": "Uzbekistan",
    "ar": "أوزبكستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/uzbekistan/",
-   "updated": "2026-10-13",
-   "read_failed": false
+   "updated": "2026-10-13"
   },
   "vanuatu": {
    "name": "Vanuatu",
    "ar": "فانواتو",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/vanuatu/",
-   "updated": "2026-07-31",
-   "read_failed": false
+   "updated": "2026-07-31"
   },
   "venezuela": {
    "name": "Venezuela",
    "ar": "فنزويلا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/venezuela/",
-   "updated": "2026-10-30",
-   "read_failed": false
+   "updated": "2026-10-30"
   },
   "vietnam": {
    "name": "Vietnam",
    "ar": "فيتنام",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/vietnam/",
-   "updated": "2025-06-23",
-   "read_failed": false
+   "updated": "2025-06-23"
   },
   "yemen": {
    "name": "Yemen",
    "ar": "اليمن",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/yemen/",
-   "updated": "2025-05-12",
-   "read_failed": false
+   "updated": "2025-05-12"
   },
   "zambia": {
    "name": "Zambia",
    "ar": "زامبيا",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zambia/",
-   "updated": "2026-09-18",
-   "read_failed": false
+   "updated": "2026-09-18"
   },
   "zimbabwe": {
    "name": "Zimbabwe",
    "ar": "زيمبابوي",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zimbabwe/",
-   "updated": "2026-10-14",
-   "read_failed": false
+   "updated": "2026-10-14"
   }
  },
  "officials": [
