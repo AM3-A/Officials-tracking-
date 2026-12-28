@@ -3,6 +3,7 @@ import argparse
 import csv
 import json
 import os
+import re
 import shutil
 import sys
 from datetime import date, datetime, timezone
@@ -15,7 +16,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 import arabic  # noqa: E402
 import cia  # noqa: E402
 import excel  # noqa: E402
+import groups  # noqa: E402
 import merge  # noqa: E402
+import posts  # noqa: E402
 import sources  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -68,6 +71,32 @@ def diff(old, new, slugs, today):
     return out
 
 
+KIND_AR = {"New post": "منصب جديد", "Post removed": "منصب ملغى", "Replaced": "تغيير", "Added": "إضافة", "Left": "مغادرة"}
+
+
+def translate_changes(changes, officials, countries):
+    """Adds Arabic versions for display. The stored log stays in English."""
+    names, slugs = {}, {c["name"]: s for s, c in countries.items()}
+    for o in officials:
+        if o["name"]:
+            names[o["name"]] = o["name_ar"]
+
+    def people(text):
+        out = []
+        for part in filter(None, text.split("; ")):
+            bare = re.sub(r" \(acting\)$", "", part)
+            ar = {"(vacant)": "(شاغر)", "(not listed)": "(غير مدرج)"}.get(part) or names.get(bare) or bare
+            out.append(ar + (" (بالإنابة)" if bare != part else ""))
+        return "؛ ".join(out)
+    res = []
+    for c in changes:
+        slug = slugs.get(c["country"], "")
+        bare = re.sub(r" \([^()]*(Government|Region)[^()]*\)$", "", c["position"])
+        res.append({**c, "country_ar": countries.get(slug, {}).get("ar", c["country"]), "position_ar": posts.arabic(bare, slug) or c["position"],
+                    "change_ar": KIND_AR.get(c["change"], c["change"]), "before_ar": people(c["before"]), "after_ar": people(c["after"])})
+    return res
+
+
 def google(o):
     if not o["name"]:
         return ""
@@ -77,6 +106,11 @@ def google(o):
 
 def add_arabic(officials, iso, data, wd):
     over = arabic.load_overrides(data / "arabic_names.csv")
+    checked = {}  # names reviewed one by one when the Arabic version was made
+    path = ROOT / "data" / "arabic_reviewed.csv"
+    if path.exists():
+        with path.open(encoding="utf-8-sig", newline="") as f:
+            checked = {(r["country"].lower(), " ".join(arabic.fold(r["name"]))): (r["name_ar"], r["sure"] == "yes") for r in csv.DictReader(f)}
     exact = wd.by_article([o["title"] for o in officials if o.get("title")]) if wd else {}
     order = {"head": 0, "minister": 1, "bank": 2, "diplomat": 3}
     seen, by_key = {}, {}
@@ -94,6 +128,8 @@ def add_arabic(officials, iso, data, wd):
             head = wd.head(o["name"], code) if wd and o["category"] == "head" else None
             if fixed:
                 seen[key] = (fixed, "manual")
+            elif checked.get((o["country"].lower(), " ".join(arabic.fold(o["name"]))), ("", False))[1]:
+                seen[key] = (checked[o["country"].lower(), " ".join(arabic.fold(o["name"]))][0], "reviewed")
             elif known:
                 seen[key] = (known, "wikidata")
             elif head:
@@ -101,7 +137,7 @@ def add_arabic(officials, iso, data, wd):
             else:
                 hit = wd.lookup(o["name"], code) if wd else None
                 seen[key] = (hit["ar"], "wikidata") if hit and hit.get("ar") else \
-                    (arabic.spell(o["name"], code), "auto")
+                    (checked.get((o["country"].lower(), " ".join(arabic.fold(o["name"]))), (arabic.spell(o["name"], code),))[0], "auto")
         o["name_ar"], o["ar_source"] = seen[key]
 
 
@@ -196,6 +232,12 @@ def main():
     print("MERGE", tally, flush=True)
     add_arabic(officials, iso, a.data, wd)
 
+    for o in officials:
+        o["position_ar"] = posts.arabic(o["position"], o["slug"]) or ""
+        o["section_ar"] = groups.section(o["section"])
+    for slug, c in countries.items():
+        c["groups"] = groups.of(slug)
+
     path, changes = a.data / "changes.csv", []
     if path.exists():
         with path.open(encoding="utf-8-sig", newline="") as f:
@@ -208,19 +250,22 @@ def main():
     changes = new + changes
     a.data.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, CH)
+        w = csv.DictWriter(f, CH, extrasaction="ignore")
         w.writeheader()
         w.writerows(changes)
 
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    result = {"v": 2, "checked": now, "cia_checked": checked, "sources": notes, "tally": tally, "stale_days": STALE_DAYS, "failed": failed, "countries": countries, "officials": officials}
+    result = {"v": 2, "checked": now, "cia_checked": checked, "sources": notes, "tally": tally,
+              "groups": {k: v[:2] for k, v in groups.GROUPS.items()}, "regions": {k: v[:2] for k, v in groups.REGIONS.items()}, "views": groups.VIEWS, "stale_days": STALE_DAYS, "failed": failed, "countries": countries, "officials": officials}
     save(a.data / "officials.json", result)
     save(a.data / "wikidata_cache.json", cache)
     out = a.site / "data"
     out.mkdir(parents=True, exist_ok=True)
     shutil.copy(a.data / "officials.json", out / "officials.json")
+    changes = translate_changes(changes, officials, countries)
     (out / "changes.json").write_text(json.dumps(changes[:1000], ensure_ascii=False), encoding="utf-8")
-    excel.write(out / "officials.xlsx", officials, countries, changes, now, STALE_DAYS)
+    for lang, name in (("en", "officials.xlsx"), ("ar", "officials-ar.xlsx")):
+        excel.write(out / name, officials, countries, changes, now, STALE_DAYS, lang)
     n = {}
     for o in officials:
         n[o["ar_source"] or "no name"] = n.get(o["ar_source"] or "no name", 0) + 1

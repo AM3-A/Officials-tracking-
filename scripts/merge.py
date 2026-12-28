@@ -3,13 +3,16 @@
 A name from another source replaces the CIA's only when it is demonstrably newer:
   - the person took office after the CIA last updated that country, or
   - an official list published after that date (World Bank) names someone else, or
-  - Wikipedia's leaders page, read today, names someone else and gives no date.
+  - it is a head of state or government: Wikipedia's protected leaders page, read today, wins. A CIA page can
+    carry a recent date because of another post while its leader is out of date.
 Otherwise the CIA name stays. If the others disagree without proof of being newer, the post is flagged.
 """
 import re
+from difflib import SequenceMatcher
 from datetime import date, timedelta
 
-from sources import EXTRA, same_person, subject
+import groups
+from sources import EXTRA, plain, same_person, subject
 
 LABEL = {"state": "Head of State", "pm": "Prime Minister", "gg": "Governor General", "foreign": "Minister of Foreign Affairs",
          "finance": "Minister of Finance", "defence": "Minister of Defense", "interior": "Minister of Interior", "bank": "Governor, Central Bank"}
@@ -18,7 +21,7 @@ US = {"foreign": "Secretary of State", "finance": "Secretary of the Treasury", "
 TOPIC = {
     "foreign": [r"foreign(?! (trade|invest|commerc|econom|exchange))|external (affairs|relations)", r"international relations|international affairs|international cooperation"],
     "finance": [r"(?<![-\w])finances?\b|treasury|treasurer|exchequer|\bhacienda\b", r"\beconom(y|ic affairs)\b"],
-    "defence": [r"defen[sc]e|armed forces|military affairs"],
+    "defence": [r"defen[sc]e|armed forces|military affairs|\barmies\b"],
     "interior": [r"\binterior\b|home affairs|home department|internal affairs|homeland security", r"public security|internal security"],
 }
 LEAD = r"^((acting|caretaker|interim|transitional|transition|co-?)[ -]*)*"
@@ -56,7 +59,7 @@ def pick(rows, role, claims=()):
     if role == "bank":
         c = [r for r in rows if r["category"] == "bank" and not re.search(r"deputy|vice|trade bank|development", r["position"], re.I)]
         return c[0] if c else None
-    for pattern in TOPIC[role]:
+    for pattern in TOPIC.get(role) or groups.TOPIC[role]:
         c = []
         for r in rows:
             if r["section"] and "national" not in r["section"].lower() or r["category"] in ("bank", "diplomat"):
@@ -83,7 +86,7 @@ def decide(cia_name, cia_date, claims):
     """-> (verdict, claim). verdict: same | newer | conflict | none"""
     dated = [c for c in claims if c["since"] and c["since"] > cia_date]
     lists = [c for c in claims if c["src"] == "World Bank" and c["as_of"] and c["as_of"] > cia_date]
-    live = [c for c in claims if c["src"] == "Wikipedia" and not c["since"] and c["role"] in ("state", "pm", "gg") and c["as_of"] and c["as_of"] > cia_date]
+    live = [c for c in claims if c["src"] == "Wikipedia" and c["role"] in ("state", "pm", "gg") and c["as_of"] and c["as_of"] > cia_date]
     new = max(dated, key=lambda c: c["since"], default=None)
     official = lists[0] if lists else None
     if official and new and not same_person(official["name"], new["name"]):
@@ -99,6 +102,13 @@ def decide(cia_name, cia_date, claims):
     if best:
         if cia_name and same_person(cia_name, best["name"]):
             return "same", best
+        if best["since"] and best["since"] <= cia_date and cia_name:
+            # Already in office when the CIA page was written: a similar surname is a spelling variant, not a successor.
+            x, y = plain(cia_name).split()[-1], plain(best["name"]).split()[-1]
+            if SequenceMatcher(None, x, y).ratio() >= 0.75:
+                return "same", best
+            if best["since"] < (date.fromisoformat(cia_date) - timedelta(days=180)).isoformat():
+                best = {**best, "since": ""}  # the date of an earlier term
         return "newer", best
     if cia_name:
         for c in claims:
@@ -238,6 +248,12 @@ def merge_country(slug, country, cia_date, rows, claims):
             if r["category"] == "minister" and not r["check"] and r["name"]:
                 r["check"] = "outdated"
     for r in rows:
+        r["keys"] = [k for k in ("state", "pm") if k in leader(r["position"]) and (not r["section"] or "national" in r["section"].lower())]
+    for role in groups.VIEWS:
+        r = pick(rows, role, by.get(role, ())) if role not in ("state", "pm") else None
+        if r:
+            r["keys"].append(role)
+    for r in rows:
         if leader(r["position"]):
             r["category"] = "head"
         elif r["category"] == "head":
@@ -265,7 +281,7 @@ def merge(countries, officials, claims, today):
                 by_rows.setdefault(slug, []).append(stamp({
                     "country": name, "slug": slug, "section": "", "position": label, "name": c["name"], "honorific": "",
                     "category": "head" if role in ("state", "pm") else "bank" if role == "bank" else "minister",
-                    "status": "acting" if c["acting"] else "current"}, "added", c))
+                    "status": "acting" if c["acting"] else "current", "keys": [role]}, "added", c))
     for slug in sorted(countries, key=lambda s: countries[s]["name"].lower()):
         meta = countries[slug]
         if meta.get("extra"):

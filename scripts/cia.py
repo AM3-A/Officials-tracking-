@@ -35,6 +35,9 @@ def expand(text):
 def _case(word):
     """KEITA -> Keita, al-MANFI -> al-Manfi, O'BRIEN -> O'Brien. Mixed case is left alone."""
     def fix(part):
+        m = re.fullmatch(r"(Mc|Mac|De|Di|La|Le)([A-Z]{3,})", part)  # McFADDEN
+        if m:
+            return m.group(1) + m.group(2).capitalize()
         if len(part) < 2 or not part.isupper() or re.fullmatch(r"[IVX]{2,}", part):
             return part
         if part.startswith("MC") and len(part) > 4:

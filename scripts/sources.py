@@ -221,7 +221,7 @@ RANKS = re.compile(r"^((lieutenant|major|brigadier|army|staff|colonel|vice|rear)
 def leader_role(title):
     t = title.lower()
     if re.search(r"personal rep|representative|crown prince|general secretary|first secretary|people's assembly|elect\b|designate|"
-                 r"deputy|vice|chairman of the state affairs|leader of the|head of the .*(party|council of state)", t):
+                 r"deputy|vice|governorate|chairman of the state affairs|leader of the|head of the .*(party|council of state)", t):
         return None
     if re.search(r"governor[- ]general", t):
         return "gg"
