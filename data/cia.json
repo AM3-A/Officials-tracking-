@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T03:46:24Z",
+ "checked": "2027-01-01T03:44:17Z",
  "countries": {
   "afghanistan": {
    "name": "Afghanistan",
@@ -551,7 +551,7 @@
    "name": "Kazakhstan",
    "ar": "كازاخستان",
    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/kazakhstan/",
-   "updated": "2026-12-04"
+   "updated": "2026-12-28"
   },
   "kenya": {
    "name": "Kenya",
@@ -28531,6 +28531,16 @@
    "country": "Kazakhstan",
    "slug": "kazakhstan",
    "section": "",
+   "position": "Deputy Prime Min",
+   "category": "minister",
+   "name": "Arman Shakkaliyev",
+   "honorific": "",
+   "status": "current"
+  },
+  {
+   "country": "Kazakhstan",
+   "slug": "kazakhstan",
+   "section": "",
    "position": "Minister of Agriculture",
    "category": "minister",
    "name": "Aydarbek Saparov",
@@ -28713,7 +28723,7 @@
    "section": "",
    "position": "Minister of Trade & Integration",
    "category": "minister",
-   "name": "Arman Shakkaliyev)",
+   "name": "Arman Shakkaliyev",
    "honorific": "",
    "status": "current"
   },
